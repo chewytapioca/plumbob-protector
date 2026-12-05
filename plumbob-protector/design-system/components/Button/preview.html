@@ -1,0 +1,28 @@
+<!-- @dsCard group="Actions" height=96 -->
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><title>Button — preview</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anonymous+Pro:wght@400;700&family=DM+Sans:wght@400;500;700&display=swap">
+<style>
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--font-sans);font-size:16px;line-height:24px}
+.row{display:flex;flex-wrap:wrap;gap:var(--space-3);align-items:center;padding:var(--space-4)}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid var(--focus-ring);outline-offset:2px}
+.btn{display:inline-flex;align-items:center;gap:var(--space-2);min-height:44px;padding:0 var(--space-6);border-radius:var(--radius-md);font-family:var(--font-sans);font-weight:700;font-size:16px;text-decoration:none;cursor:pointer;border:2px solid transparent}
+.btn{transition:transform .18s ease,background-color .18s ease,box-shadow .18s ease}
+.btn:hover{transform:translateY(-2px) rotate(-1deg);box-shadow:0 3px 0 var(--stitch)}
+.btn:active{transform:translateY(0) scale(.97);box-shadow:none}
+@media (prefers-reduced-motion: reduce){.btn{transition:background-color .18s ease}.btn:hover,.btn:active{transform:none}}
+.btn-primary{background:var(--leaf);color:var(--ink)}
+.btn-primary:hover{background:var(--leaf-hover)}
+.btn-secondary:hover{background:var(--checked)}
+.btn-secondary{background:var(--card);border:2px dashed var(--stitch-strong);color:var(--ink)}
+.btn-link{color:var(--green-text);text-decoration:underline;padding:0 var(--space-2)}
+</style></head>
+<body>
+<div class="row">
+<button class="btn btn-primary" type="button">New to mods? Start here</button>
+<button class="btn btn-secondary" type="button">Something broke?</button>
+<a class="btn btn-link" href="#">Find help and tools</a>
+</div>
+</body>
+</html>

@@ -1,0 +1,62 @@
+{
+  "v": 3,
+  "layout": "files",
+  "createdOnFiles": {
+    "v": 1,
+    "at": "2026-12-01T21:50:00Z"
+  },
+  "title": "Plumbob Protector",
+  "namespace": "PlumbobProtector",
+  "libraries": [],
+  "sections": {},
+  "groups": [
+    "Icons"
+  ],
+  "assetGroups": {
+    "Icons": {
+      "name": "Icons",
+      "tile": "s",
+      "order": [
+        "flower.svg",
+        "star-4pt.svg",
+        "star-4pt-outline.svg",
+        "sparkle-pair.svg"
+      ],
+      "files": {
+        "star-4pt.svg": {
+          "name": "star-4pt.svg",
+          "blob": "e40c39c98f495686e0fc85b3280c00b7",
+          "size": 212,
+          "type": "image/svg+xml"
+        },
+        "star-4pt-outline.svg": {
+          "name": "star-4pt-outline.svg",
+          "blob": "e4bd779b5c8f81fc1428356c54dc12a4",
+          "size": 261,
+          "type": "image/svg+xml"
+        },
+        "sparkle-pair.svg": {
+          "name": "sparkle-pair.svg",
+          "blob": "adb5134145f1c792d72ce31cf4058245",
+          "size": 282,
+          "type": "image/svg+xml"
+        },
+        "flower.svg": {
+          "name": "flower.svg",
+          "blob": "9620124a44611a07e0f81cc385b89bf8",
+          "size": 566,
+          "type": "image/svg+xml"
+        }
+      }
+    }
+  },
+  "blobs": {},
+  "docs": {
+    "sections": []
+  },
+  "lastChange": {
+    "by": "Stephanie Lee",
+    "at": "2026-12-02T00:13:00Z",
+    "note": "Flower redrawn with separate round petals and a solid cream center."
+  }
+}
