@@ -1,0 +1,423 @@
+MAX 2 years ago,,,,,,
+Date,Subreddit,Post Link,Title,Content,Additional Notes,
+11/3/2026,r/sims4cc,https://www.reddit.com/r/sims4cc/comments/1xmr7fd/,some safety concerns,You could be downloading a malicious file anytime you download anything from the internet… you just need to be aware of what you’re downloading. I’ve been playing sims for over 20 years and modding 10 of those years and have never once encountered any malicious files. Even with apps and sites like curseforge you still could be downloading anything.,Believes risk is low; Stick to trusted/known sites,21
+11/3/2026,r/sims4cc,https://www.reddit.com/r/sims4cc/comments/1xmr7fd/,some safety concerns,"If you're still wary, TMex's Mod Guard help to protect your game from malicious files like that!",Use ModGuard,4
+11/3/2026,r/sims4cc,https://www.reddit.com/r/sims4cc/comments/1xmr7fd/,some safety concerns,I haven't played in a month or so (I go through periods lol) but are you referring to the simsfileshare incident? I'm not sure if its been resolved yet but I've been avoiding anything that says its been edited recently.,Check update dates & patch notes for tampering,3
+11/3/2026,r/sims4cc,https://www.reddit.com/r/sims4cc/comments/1xmr7fd/,some safety concerns,"Avoid sites you are unfamiliar with.  Ones i know are safe are the sims resource, ggmods, curseforge, modthesims, usually patreon. Sims4studio, aroundthesims,. I know alot more but im not home at the moment.  Beware of sites that have alot of third party links",Stick to trusted/known sites; Ad blocker / avoid AdFly-Linkvertise,3
+11/3/2026,r/sims4cc,https://www.reddit.com/r/sims4cc/comments/1xmr7fd/,some safety concerns,"I would recommend you to check update log in the mod description and the date of updating the file. If the update date in the log is the same, it's highly likely safe. If the file was updated after the last date in the log, it's suspicious.",Check update dates & patch notes for tampering,1
+10/30/2026,r/ModTheSims4,https://www.reddit.com/r/ModTheSims4/comments/1xj1hn1/,Best method to manage and organise mods? (new player),"Keep a list or spreadsheet of what mods you have, where you got it as a link, and who the creator is. This will save so much time when updates occur.  I also put when it last updated and what folder it is in 
+
+Also watch this post for info on updates and broken mods
+
+https://forums.ea.com/discussions/the-sims-4-mods-and-custom-content-en/broken-and-updated-sims-4-mods-and-cc-patch-1-129-oct-27-2026/13830311
+
+CC can be more than one folder deep- so mods\\CC\\Creator’s name works   
+Regular mods should just be one folder deep , so /mods/creator’s name 
+
+I use the creator’s name if I have 5 or more files and folder names like Mods Core or Mods Ui or hair male long if less.  I put all Ui mods and all core mods like xml injector in east to find folders.  ",Track mods & where they came from,4
+9/1/2026,r/sims4cc,https://www.reddit.com/r/sims4cc/comments/1w47590/,What does cab mean for cc in virus scan?,"[Original post] Whenever I download any cc I scan each file with virustotal and sometimes there will be a tag that says “cab” and clicking on it doesn’t tell me what it means. I don’t know what it means so I usually just delete the cc, can anyone tell me what that is?",Scan with VirusTotal,
+8/31/2026,r/sims4cc,https://www.reddit.com/r/sims4cc/comments/1w3gdiu/,Better BuildBuy Data Folder,"[Original post] I'm a bit wordy, so tl;dr at the bottom.  
+  
+So, I have a ton of anxiety around downloading stuff ever since that big malware issue a few years ago. Because of this, I always look in Zip folders before I unzip just to make sure that there aren't any unexpected files, like a TS4Script file when I'm just downloading some hairs or something like that.
+
+I used to have Better buildBuy last year, but due to being busy with college I have not been able to play for several months. I'm trying to get Better BuildBuy back, but when I looked in the Zip folder there was a data folder that had a .dat file, TMBIN files, and some other type of file. I know that you aren't supposed to look in the folder, but I was planning on deleting that Zip and getting a new one after I made sure there wasn't anything in it, but I wasn't expecting those types of files. Now I'm a little confused cause I thought the sort of rule is that there is only supposed to be package and ts4script files, but Better BuildBuy has these other files also.
+
+I just want to be sure that this is actually the files that Better BuildBuy is supposed to have since I can't remember what files it came with when I downloaded it before.
+
+tl;dr: Have a lot of anxiety around downloading stuff, is the data folder supposed to have a .dat and TMBIN files?","Inspect zip contents before installing; Check file types (.package = CC, scripts = red flag)",
+7/29/2026,r/sims4cc,https://www.reddit.com/r/sims4cc/comments/1v9q6re/,CC confusion on why theres configs,"[Original post] So someone on YT,  was doing CC dumps for creators, but the folders had a json and a desktop config, ran them both through virus total scanner website, nothing but the usual json files, what concerned me was the desktop configs hidden alongside them, now, i don't usually play the sims 4 with pre made folders made  up of CC for a certain style or seek out help from other people, but genuinely curious if i should be worried, or not since virus total scanner and windows defender both said all files were safe, but i don't trust it.",Scan with VirusTotal; Inspect zip contents before installing,
+7/29/2026,r/sims4cc,https://www.reddit.com/r/sims4cc/comments/1v9q6re/,CC confusion on why theres configs,**Don’t Download Random CC Folders**. you’re risking your entire computer just to be lazy. delete that garbage.,Avoid reuploads & bulk CC folders,26
+7/29/2026,r/sims4cc,https://www.reddit.com/r/sims4cc/comments/1v9q6re/,CC confusion on why theres configs,"Always open CC dumps and transfer only package files. I wouldn't be surprised that json & config are posters own files, they just uploaded the whole thing without cleanup.","Avoid reuploads & bulk CC folders; Check file types (.package = CC, scripts = red flag); Inspect zip contents before installing",6
+7/29/2026,r/sims4cc,https://www.reddit.com/r/sims4cc/comments/1v9q6re/,CC confusion on why theres configs,"What you need to worry about are the Script files. Package or Config files are very unlikely to be harmful.
+
+As a general rule, always download from sources you trust. ","Check file types (.package = CC, scripts = red flag); Stick to trusted/known sites",5
+7/29/2026,r/sims4cc,https://www.reddit.com/r/sims4cc/comments/1v9q6re/,CC confusion on why theres configs,"1. NEVER download someone’s CC folder, it could have anything in it   
+2. Download directly from the creator, as it’s against most TOU’s to add it into a folder for people to download all at once ",Avoid reuploads & bulk CC folders; Download from original creator,3
+6/30/2026,r/ModTheSims4,https://www.reddit.com/r/ModTheSims4/comments/1uk1bel/,Malware concerns,.dat is a safe file format. It's short for data. Some mods just use it to store settings or game-related data.,"Check file types (.package = CC, scripts = red flag)",8
+6/29/2026,r/thesims,https://www.reddit.com/r/thesims/comments/1uigs1e/,Mods Are Not .exe/.bat Files. Ever.,"Thank you for posting this. I learnt my lesson about .exe mods over 12 years ago, but the point is that there will also be someone who doesn't know and falls into that same trap, and maybe it's posts like this that steer them away from it 🫡",Never run .exe/.bat,330
+6/29/2026,r/thesims,https://www.reddit.com/r/thesims/comments/1uigs1e/,Mods Are Not .exe/.bat Files. Ever.,"So many people have poor modding knowledge these days. I see so many posts, here and in other gaming subs, where someone is having a mod conflict and they don't even know what mods they have because they've just downloaded a ""highest recommended"" folder or something and haven't bothered to read through and see what they're putting in their game.",Avoid reuploads & bulk CC folders; Track mods & where they came from,156
+6/29/2026,r/thesims,https://www.reddit.com/r/thesims/comments/1uigs1e/,Mods Are Not .exe/.bat Files. Ever.,i heard its also good to know which sort of mods come with script files or not. for example if cc clothing comes with a script file that can also be a red flag since those only come as .packages and dont need script files as theyre just clothes and not a mod that changes/adds gameplay,"Check file types (.package = CC, scripts = red flag)",74
+6/29/2026,r/thesims,https://www.reddit.com/r/thesims/comments/1uigs1e/,Mods Are Not .exe/.bat Files. Ever.,"Most antiviruses are bloatware or straight up malware themselves. Windows defender is better than most. McAfee, Avast, AVG, Kaspersky, and Norton have all been found doing very shady things, from spying on users and collecting their personal information, to straight up mining crypto on user's GPUs. 
+
+The only time I would recommend getting an antivirus is if you're running Linux, in which case get MalwareBytes. ",Use antivirus/anti-malware,47
+6/29/2026,r/thesims,https://www.reddit.com/r/thesims/comments/1uigs1e/,Mods Are Not .exe/.bat Files. Ever.,"# Mods Are Not .exe/.bat Files. Ever.
+
+point. blank. period",Never run .exe/.bat,42
+6/29/2026,r/sims4cc,https://www.reddit.com/r/sims4cc/comments/1uigsjt/,Mods Are Not .exe/.bat Files. Ever.,[Original post] [Image/link post],Never run .exe/.bat,
+6/24/2026,r/ModTheSims4,https://www.reddit.com/r/ModTheSims4/comments/1ue5hlj/,Is Mod The Sims website considered safe now?,"THE SIMS 4 IS UPDATING ON THE 30TH ON THIS MONTH?????????????? ALL THAT HARD WORK JUST TO REUPDATE EVERYTHING AGAIN   
+![gif](giphy|2VAateam5qzde)",Download from original creator,6
+6/24/2026,r/ModTheSims4,https://www.reddit.com/r/ModTheSims4/comments/1ue5hlj/,Is Mod The Sims website considered safe now?,"As far as I know Icemunmun does not currently have access to the mts food group account. So the custom drink and food interactions posted on MTS aren't even the most recent versions.
+
+They have been posting the current files [to their Patreon in a .zip that includes their custom food objects](https://www.patreon.com/icemunmun/posts/custom-food-53555435) for the past couple of months. So you can get the most up to date version there.",Wait or play offline before updating after patches,5
+6/24/2026,r/ModTheSims4,https://www.reddit.com/r/ModTheSims4/comments/1ue5hlj/,Is Mod The Sims website considered safe now?,"I just a notification from my game earlier saying it’s updating on the 30th so maybe wait to do the mods lol. I have a lot that work outdated anyway but just to be safe I’d wait a week or two. Also I’m very sorry but idk anything about MTS as I’ve never used it, I just figured I’d pop in and say that 😅",Use antivirus/anti-malware; Ad blocker / avoid AdFly-Linkvertise,2
+6/10/2026,r/sims4cc,https://www.reddit.com/r/sims4cc/comments/1u1vveh/,Is patreon 100% safe when downloading cc?,"It’s SO extremely unlikely. Just use your discretion when it comes to downloading cc in general, on or off patreon.  I’ve never gotten a virus from any sims related download.",Believes risk is low,15
+6/10/2026,r/sims4cc,https://www.reddit.com/r/sims4cc/comments/1u1vveh/,Is patreon 100% safe when downloading cc?,"Nothing is 100% safe on the internet, 99.999 % from most Patreon sites but still, be careful.",Believes risk is low,10
+6/10/2026,r/sims4cc,https://www.reddit.com/r/sims4cc/comments/1u1vveh/,Is patreon 100% safe when downloading cc?,"It’s pretty safe I believe but nothing is ever truly safe online. I also think (and I could be wrong about this it’s been a few years) when the permawallers were trying to catch and punish those who were sharing their CC, they put stuff in their downloads on Patreon. So you can trust what you download as much as you can trust the creator.",Download from original creator; Notes limits of a tool/platform,3
+5/21/2026,r/sims4cc,https://www.reddit.com/r/sims4cc/comments/1tjihok/,Who is gwith princess,"I really wouldn't download anyone else's cc because you don't know what's in there. If something is wrong with your game you have no clue what item is responsible for it. 
+
+And of course viruses and malware ",Avoid reuploads & bulk CC folders,25
+5/21/2026,r/sims4cc,https://www.reddit.com/r/sims4cc/comments/1tjihok/,Who is gwith princess,"
+No Bulk CC Folders or Requests - To ensure your game stays stable, we don't allow requests for 'all-in-one' custom content (CC) folders or bulk download links **not from the original creators**. Large CC hauls often contain outdated or broken files that can cause technical issues. We recommend downloading items individually from the original creators to make sure you have the most up-to-date versions. Posts discussing asking for shared folders will be removed.",Avoid reuploads & bulk CC folders,1
+4/13/2026,r/ModTheSims4,https://www.reddit.com/r/ModTheSims4/comments/1sk2z38/,So I haven't updated the Sims 4 since before the imaginary friend update. Is it a good time to finally update my game with the newest mods. Is that malware stuff still going on?,"I picked up my game like two three weeks ago, all my mods were fine I just had to delete one because it was fickkng up the UI. Mods like bbb, tool, wickedwhims, venue, teleport sims, mccc, etc needs to be updated since they carry a big part of the game if you have them downloaded. I suggest downloading sims mod manager, it shows you exactly what mods that needs to be updated. For cc you can download sims 4 tray importer. It helps you see which cas content for every sim is missing a backup or if it needs an update!",Wait or play offline before updating after patches,3
+4/13/2026,r/ModTheSims4,https://www.reddit.com/r/ModTheSims4/comments/1sk2z38/,So I haven't updated the Sims 4 since before the imaginary friend update. Is it a good time to finally update my game with the newest mods. Is that malware stuff still going on?,I usually wait a month or so before updating but life got in the way and I haven't touched the Sims since the end of August last year,Use ModGuard; Believes risk is low,2
+4/13/2026,r/ModTheSims4,https://www.reddit.com/r/ModTheSims4/comments/1sk2z38/,So I haven't updated the Sims 4 since before the imaginary friend update. Is it a good time to finally update my game with the newest mods. Is that malware stuff still going on?,I luckily don't have CC but the rest of those I do have. Is the UI mod updated too. The one where you can click on your needs to increase and decrease it,"Wait or play offline before updating after patches; Follow community alerts (Discord, Sims After Dark, EA list)",1
+4/12/2026,r/ModTheSims4,https://www.reddit.com/r/ModTheSims4/comments/1sj0u73/,Mods in the sims,"I say this as an avid modder of all games I play.
+
+Sims 4 modding scene is an absolute shit show. 
+
+The real answer is, each mod has its own Patreon page somewhere, and it's reposted only on platforms that particular creator likes. So l, if you want to cover your bases, you need to look at:
+
+The Sims Resource
+CurseForge
+Nexus
+LL
+
+They will give you access to about 25% of uploaded mods. Everything else is Patreon, so good luck. You'll run into tons of shady hosting websites limiting your download to 1 MBs.
+
+There's also resources like TS4Rebels and Dollhouse Mafia that can hook you up with Paywalled CC.
+
+For a game that could really use its player. Party Modders Hub, the greed takes over and makes it a mess for the common player.
+",Download from original creator; Stick to trusted/known sites,6
+4/12/2026,r/ModTheSims4,https://www.reddit.com/r/ModTheSims4/comments/1sj0u73/,Mods in the sims,"I use  [scarletsrealm.com](https://scarletsrealm.com/) to find new mods, but also to keep up on their status (updated, broken, etc). 
+","Use curated mod lists (e.g., Scarlet's Realm); Follow community alerts (Discord, Sims After Dark, EA list)",3
+4/8/2026,r/sims4cc,https://www.reddit.com/r/sims4cc/comments/1sfs9im/,safe and unsafe downloads?,"If possible, download off Patreon. That's the safest platform. After that, Google Drive, Mega and Sim File Share are the secondary safest in general. 
+
+MediaFire isn't inherently a malicious site, but the issue is that if the creator uploading there doesn't have a premium account, you'll face ads. Ads that open up other tabs on your device. And yeah, sometimes these ads are infected. I have a VPN, a anvirus program and a adblocker, and I *still* get the ads. So, I'd say use your own judgement when it comes to MediaFire. ",Download from original creator; Stick to trusted/known sites; Ad blocker / avoid AdFly-Linkvertise,1
+3/29/2026,r/ModTheSims4,https://www.reddit.com/r/ModTheSims4/comments/1s6ibrt/,Safe Source for The Sound Tool download?,"modthesims is mostly fine, just stay away from the few compromised accounts. and check the update dates on the post. if it’s been recently updated without any stated reason, steer clear.",Check update dates & patch notes for tampering; Stick to trusted/known sites,2
+3/15/2026,r/thesims,https://www.reddit.com/r/thesims/comments/1ru7yqe/,Opinion: EA should implement anti malware feature,"Downloading non-official assets is 100% consumer choice... why would we need EA to police that?
+
+It's so avoidable by simply not downloading sketchy stuff from sketchy websites. Which in turn you should be able to identify without the help of billion dollar company, by just using common sense and media literacy.",Believes risk is low,7
+3/15/2026,r/thesims,https://www.reddit.com/r/thesims/comments/1ru7yqe/,Opinion: EA should implement anti malware feature,"TwistedMexi's ModGuard isn't anti-malware. ModGuard blocks .ts4scripts that attempt to open links from the internet. If a mod you download is malware, there is nothing ModGuard can do for you.
+
+EA is a game dev company, not a cybersecurity company. They don't have the ability to develop anti-malware features.",Notes limits of a tool/platform,3
+3/11/2026,r/ModTheSims4,https://www.reddit.com/r/ModTheSims4/comments/1rr3jl1/,Sims mods help,Most creators just have their own website or a Patreon where you can safely download their mods from. As long as you download from reputable modders then you’re like 99% safe. If you want to download something but isn’t sure if the download link is safe you can always hover your mouse over the link and check the bottom left corner of your browser to see the URL of the download link.,Download from original creator; Check link destination before clicking,3
+3/11/2026,r/ModTheSims4,https://www.reddit.com/r/ModTheSims4/comments/1rr3jl1/,Sims mods help,"direct from creator’s patreon or tumblr, or their personal website if they have one. curseforge is far from the only good free mod site, especially considering it’s not even good.",Download from original creator,1
+3/11/2026,r/ModTheSims4,https://www.reddit.com/r/ModTheSims4/comments/1rr3jl1/,Sims mods help,"CurseForge is one of the safest, but it’s definitely not the only option. A lot of creators use:
+- their own websites
+- Patreon (free posts)
+- Tumblr (they usually link to safe downloads there)
+- TSR
+
+The main thing is to download directly from the creator or trusted platforms, not random reuploads. If you want something a bit easier to browse, use using ModCo since everything’s organized and you can find free mods there without jumping through sketchy sites
+",Download from original creator; Stick to trusted/known sites; Avoid reuploads & bulk CC folders,1
+2/16/2026,r/sims4cc,https://www.reddit.com/r/sims4cc/comments/1r6kyf5/,Modding the Sims: A Guide for Beginners!,"[Original post] \*\*A Guide to Mod Sorting\*\*
+
+(I hope this is allowed and that I used the right flair! I just see these questions a lot and hoped to help.)
+
+Modding the Sims is a fun way to expand on or modify your playstyle, but it can be an overwhelming process for many beginners! I've been modding most of my games since I got my first PC, and while I am no expert, I thought I could give some advice that would be useful for anyone looking to get into modding. I hope this guide is straightforward and answers some of the questions people can have when getting started!
+
+
+
+\*\*What is a 'mod'? What is 'custom content'?\*\* 
+
+
+
+'Mods' are files which end in .package or .script which add content into the game or modify elements of the game's code directly. 'Package' files typically add items like clothing, hairs, and furniture. 'Script' files modify parts of the game itself, or tell a package file what to do. 
+
+
+
+Custom Content usually refers to non-gameplay changes- things like hair, clothing, etc. These typically don't have script files. Functionally, though, mods and CC go in the same place. 
+
+
+
+For example, in this \[Spinning Wheel\](https://www.patreon.com/posts/mod-functional-100096864) mod, the 'package' file would be the spinning wheel itself, while the script file would tell this object what to do. There is more to it than that, but that's all you really need to know for the basics. This file, like many you will download, is 'zipped'- it must be opened and the files taken out/placed somewhere else to work. 
+
+
+
+File sorting and organizing your mods is important in the Sims- most importantly, where 'script' files are placed. These can be placed in the 'Mods' folder directly, or ONE folder deep, but NO FURTHER. For example, you could put a mod in the directory The Sims 4/Mods/Creator Name, but you could NOT do The Sims 4/Mods/Creator Name/Creator Mod, as the script file would not be read. Package files, on the other hand, can be safely placed up to FIVE folders deep. 
+
+
+
+\*\*So, how do we know this?\*\* You may see a file in your Mods folder called 'resource.cfg'. This file is important, and is generated by the game itself, so do not mistake it for a mod- this file should ALWAYS be in your Mods folder. If we open this file in notepad, we can see the following: 
+
+
+
+""Priority 500
+
+PackedFile \*.package
+
+PackedFile \*/\*.package
+
+PackedFile \*/\*/\*.package
+
+PackedFile \*/\*/\*/\*.package
+
+PackedFile \*/\*/\*/\*/\*.package
+
+PackedFile \*/\*/\*/\*/\*/\*.package""
+
+
+
+What t","Download from original creator; Stick to trusted/known sites; Check file types (.package = CC, scripts = red flag); Track mods & where they came from; Wait or play offline before updating after patches",
+2/16/2026,r/sims4cc,https://www.reddit.com/r/sims4cc/comments/1r6kyf5/,Modding the Sims: A Guide for Beginners!,"This is a great rundown and I'm sure it will help simmers new to the game, so thx for the input!  
+I'd like to add one piece of advice:
+
+If you play with mods and you know that an update is coming, switch to offline mode and stay offline until all mods are updated",Wait or play offline before updating after patches,2
+2/16/2026,r/sims4cc,https://www.reddit.com/r/sims4cc/comments/1r6kyf5/,Modding the Sims: A Guide for Beginners!,"Typically things that alter the gameplay in any way need to be watched. Things like clothing, decor objects, wallpapers, etc, are *usually* safe until theres a weird update that changes something for those items.
+
+Stuff like MCCC, UI Cheats extension, More CAS columns, all of LittleMsSams mods, things like that, need to be checked every so often, and ALWAYS after an update. (Although you should try to check as much as you can after an update anyway.)
+
+BetterExceptions is an amazing tool for helping point out things that may have an issue after a patch has dropped.",Wait or play offline before updating after patches,2
+12/25/2025,r/sims4cc,https://www.reddit.com/r/sims4cc/comments/1pv503y/,Just got first PC,Don't download from sketchy sites...I get all mine from Tumblr and Patreon. I check Pinterest too but it always leads back to Tumblr and Patreon. And all the creators download links be fine.,Stick to trusted/known sites; Download from original creator,3
+12/25/2025,r/sims4cc,https://www.reddit.com/r/sims4cc/comments/1pv503y/,Just got first PC,"i find most of my cc on pinterest, which will (usually) link to or have the creator in the image. creators distribute on patreon, tumblr, curseforge and TheSimsResource mainly. common upload sites include: simsfileshare, mediafire, google drive, sometimes dropbox.
+
+don't click simsdom links, don't support adfly/linkvertise (you can use a bypasser like [this](https://bypass.vip/) but you can also just google bypassers if it doesn't work for you). personally i don't support paid cc, but that's up to you (you can find almost anything with a little legwork anyway).
+
+there's a malware detection tool you can install[here](https://www.patreon.com/posts/modguard-mod-v1-98126153). twistedmexi also has [better exceptions](https://www.patreon.com/posts/better-v3-15-130049745) which is useful for when cc/mods are causing errors in your game. :-)
+
+[mc command center](https://deaderpool-mccc.com/) is the most popular mod probably, usually on everyone's ""must have'"" lists. it lets you tool around with lots of things, including cheats, autonomy, disabling cas items for random generated sims etc. you can poke around the site for more info and play with it in your game. they have a discord server for troubleshooting i believe.
+
+[ui cheats](https://www.patreon.com/posts/ui-cheats-v1-51-26240068) makes cheating easier and clickable on the UI.
+
+for cc itself, anything on TSR, patreon and curseforge should be safe, and generally simsfileshare is safe too. google drive will scan it for you if the file isn't too big. i'm assuming you have windows, so your computer's antivirus should take care of the rest if you have it enabled. you could scan anything you're unsure about. the spanish site mundosims is usually okay too iirc if you have an adblocker on, it just links to other sites tho. modthesims is a bit outdated, but is usually safe as well.
+
+my [pinterest](https://pin.it/3ti1k1bNd) board for sims is ultra sorted, but i can't guarantee all the links will work, might require googling and legwork. (right click and search image usually does the trick for most things tbh).
+
+some trusted creators that afaik you don't have to worry about DLing from, save some crazy incident where they get hacked or something. mostly cas but ppl can chime in with build/buy 🙏:
+
+-trillyke
+-pralinesims
+-simandy
+-nothern siberia winds
+-johnnysims
+-miikocc
+-joshseoh
+-squeamishsims
+-adrienpastel
+-clumsyalien
+-smsims/myobi/ephiny (you'll see them go by all three, but it's the same creator)
+-jius-sims
+-jellypa",Download from original creator; Ad blocker / avoid AdFly-Linkvertise; Avoid specific sites,3
+11/30/2025,r/sims4cc,https://www.reddit.com/r/sims4cc/comments/1pau14k/,Is this a safe website?,"I would avoid it. My privacy extensions often flag it, and it doesn’t host cc. All[of that cc can be found directly from the creators more safely.](https://www.reddit.com/r/sims4cc/comments/1dljq16/is_sims4cccom_safe/) If you see ff there you like, just search the title and creator and find the real original post.",Avoid specific sites; Download from original creator,53
+7/21/2025,r/sims4cc,https://www.reddit.com/r/sims4cc/comments/1m544ha/,viruses,"no, and its hard to get viruses from CC. dont click on random links and if the mod comes in zip form make sure every file in it has .package as an extension","Check file types (.package = CC, scripts = red flag); Inspect zip contents before installing; Check link destination before clicking",8
+7/21/2025,r/sims4cc,https://www.reddit.com/r/sims4cc/comments/1m544ha/,viruses,"Not personally but I've seen the alerts now and then when a modders files get compromised and we are warned against downloading them for a while. I primarily download directly from the creators patreon though and only use curseforge or tsr when it's the only option. And never, ever random bulk cc folders made by a third party.",Download from original creator; Avoid reuploads & bulk CC folders,2
+7/20/2025,r/sims4cc,https://www.reddit.com/r/sims4cc/comments/1m4r46k/,Have i got a virus from cc?,"A virus won't be in a .package file, so if you were downloading a .package file, it wasn't a virus. Astya is a pretty well-known creator; I've never heard of any issues with their stuff.","Check file types (.package = CC, scripts = red flag)",13
+7/20/2025,r/sims4cc,https://www.reddit.com/r/sims4cc/comments/1m4r46k/,Have i got a virus from cc?,"firstly i rec downloading [modguard](https://www.patreon.com/posts/modguard-mod-v1-98126153) if that's something youre worried about, but secondly probably not? like the other commenter said, since that set is just .package files theres a pretty low chance its a virus. it could just be an issue with your computer hardware. also corrupt sims files are more likely to come from outdated trait mods or scripts if youre playing modded","Use ModGuard; Check file types (.package = CC, scripts = red flag)",9
+7/20/2025,r/sims4cc,https://www.reddit.com/r/sims4cc/comments/1m4r46k/,Have i got a virus from cc?,"Never, and I got it off of kemono (do NOT go there if you dont have virus block,or ad block)",Ad blocker / avoid AdFly-Linkvertise,2
+6/27/2025,r/sims4cc,https://www.reddit.com/r/sims4cc/comments/1lm52ed/,Are .Package files Safe to Download ?,"Yes. '.package' files are safe. They cannot contain viruses as far as I'm aware. 
+
+The issue is with other file extensions, such as '.ts4script', '.exe' and '.bat'. They can be legitimate, but they can also be malware, and so generally...if you're new to modding or you're not the type keep a eye on sims-related news, I'd stay way from them. The issue is that because these types of file extensions are about changing and modifying the game code, it also makes it easy for a person to put in something malicious that activates when you run the game or just when you install it at all. 
+
+🫡","Check file types (.package = CC, scripts = red flag); Never run .exe/.bat",8
+5/5/2025,r/sims4cc,https://www.reddit.com/r/sims4cc/comments/1kfblwx/,Tips on restarting Cc/ Mod folder,[Original post] In January I unfortunately had to wipe my PC because of a virus i downloaded when cc shopping. I’ve lost motivation to restart due to fear of virus again. Any free virus scanners/ tips to avoid sketchy CC and mods?,"Use antivirus/anti-malware; Remediation (delete, scan, change passwords, reinstall)",
+5/5/2025,r/sims4cc,https://www.reddit.com/r/sims4cc/comments/1kfblwx/,Tips on restarting Cc/ Mod folder,"I personally focus myself to Patreon, Tumblrs with trustworthy followings, CurseForge, ModTheSims, and SimFileShare (ONLY once I'm completely sure that the SFS item is indeed a .package file and nothing else, nor are the upload-versus-update dates strangely far apart indicating that it may have been tampered with).  So far I've kept my folders very clean!
+
+And as the first commenter said, avoid AdFly like the plague.","Stick to trusted/known sites; Check file types (.package = CC, scripts = red flag); Check update dates & patch notes for tampering",12
+5/5/2025,r/sims4cc,https://www.reddit.com/r/sims4cc/comments/1kfblwx/,Tips on restarting Cc/ Mod folder,"I only use TSR, itch.io , Patreon and MTS to download my mods and cc. Also the Vault. Never download anything about adfly and other scetchy sides. 
+
+Google the mod/cc and look for official sides too.",Stick to trusted/known sites; Ad blocker / avoid AdFly-Linkvertise,7
+5/5/2025,r/sims4cc,https://www.reddit.com/r/sims4cc/comments/1kfblwx/,Tips on restarting Cc/ Mod folder,I pretty much only use patreon. If you’re restarting I recommend making folders for each creator! Makes it’s so much easier to update CC.,Download from original creator; Track mods & where they came from,5
+5/5/2025,r/sims4cc,https://www.reddit.com/r/sims4cc/comments/1kfblwx/,Tips on restarting Cc/ Mod folder,"much like a lot of people here, i almost exclusively limit myself to patreon and simfileshare. at the moment, patreon is going to be the absolute safest, since some creator's SFS accounts have unfortunately gotten hacked. SFS is still safe, but you need to triple check that you're downloading .package files and nothing else, like what u/GildedGreyMist said! [here's a link to a bunch of cc creators that are on patreon!](https://www.reddit.com/r/sims4cc/s/3DNqk6i2oy)","Download from original creator; Check file types (.package = CC, scripts = red flag)",2
+5/5/2025,r/sims4cc,https://www.reddit.com/r/sims4cc/comments/1kfblwx/,Tips on restarting Cc/ Mod folder,"I strictly only download from known sites for CC, like ModtheSims, TSR, Tumblr, and Patreon. Once in a while I’ll download from Simfileshare.",Stick to trusted/known sites,1
+4/23/2025,r/sims4cc,https://www.reddit.com/r/sims4cc/comments/1k5mnmj/,does anyone have a list of the cc creators that were hacked??,"So far (or as far as I've seen), the creators that have absolutely been certain to have been hacked are:
+
+**Simandy**  
+**TheNinthWaveSims**  
+**Pixelunivairse**
+
+Here are some suggestions from me, someone who isn't an expert or anything, but also very much loves to CC shop on the near daily: 
+
+Get [ModGuard by TwistedMexi!](https://www.patreon.com/posts/98126153)  It'll run scans for potential dangers in CC and mods you've installed and warn you.  Also keep your antivirus active and run scans on anything you download.
+
+Be sure to check your downloads!  Do NOT run any .exe or .bat files.  CC, such as CAS items or Build/Buy items, are always .PACKAGE files.
+
+If you do want to use SFS, make sure you look at the date of upload AND the date of update.  If an upload or an update is within the last 3 to 4 weeks, to stay perfectly safe, don't bother downloading them!
+
+Downloading potential risks isn't dangerous immediately, alright?  So if you're worried about something you've downloaded but haven't put into the game/run the game with yet, you're still safe!  Just delete anything that you think is suspicious, or your computer thinks is suspicious, and you'll be safe.  It's *running* the program with the dangerous file that you have to worry about specifically.
+
+But if you want some CC or mods from folks I use (I use Maxis Match), throw me a DM, I've got MANY GBs of creators I'm happy to share!
+
+Good luck out there, I'm really hoping the creators can get their accounts back and under their control again.","Use ModGuard; Follow community alerts (Discord, Sims After Dark, EA list)",14
+4/23/2025,r/sims4cc,https://www.reddit.com/r/sims4cc/comments/1k5mnmj/,does anyone have a list of the cc creators that were hacked??,"Just so your aware (source: Deaderpool Discord)
+
+
+*Note that unlike previous malware coming from Sims mods, this one does not rely on you running the game with a script file installed, so ModGuard will not help stop any infection. However, if you have unzipped these exe files into your Mods folder, get rid of them anyway! And if you don't have Modguard installed, install it now.*
+
+
+-
+
+
+The tips here are all pretty solid, but wanted to add the tidbit ModGuard is confirmed not detect it, so don't solely rely on it. Though its still useful to keep installed! ","Follow community alerts (Discord, Sims After Dark, EA list); Notes limits of a tool/platform; Never run .exe/.bat",4
+4/23/2025,r/sims4cc,https://www.reddit.com/r/sims4cc/comments/1k5mnmj/,does anyone have a list of the cc creators that were hacked??,"Beware of anything from Simfileshare right now! If there's any install.exe/install.bat file or anything that ends with .exe it's most definitely not safe. Also, it's recommended to quickly throw the downloaded files on Virus Total to check if everything is fine. And to be sure, if it's a Zip file, always check the content in it before extracting :)",Never run .exe/.bat; Scan with VirusTotal; Inspect zip contents before installing,2
+4/16/2025,r/sims4cc,https://www.reddit.com/r/sims4cc/comments/1k0fawj/,Fear of downloading CC,"[Original post] Hey,
+
+Is downloading .package files safe from viruses? What should we look out for in zipper tray and cc files, virus-wise?
+
+Is scanning every file with VirusTotal safe?","Check file types (.package = CC, scripts = red flag); Scan with VirusTotal",
+4/14/2025,r/sims4cc,https://www.reddit.com/r/sims4cc/comments/1jzcyb2/,Warning Update: Multiple CC creators have had their SFS accounts hacked. SFS is aware of the issue,[Original post] Both Simandy and TheNinthWaveSims have reported their SFS accounts being hacked recently. Be extra careful when downloading mods and make sure they are .package files. I would also recommend scanning large mod files/folders with Malwarebytes.,"Follow community alerts (Discord, Sims After Dark, EA list); Check file types (.package = CC, scripts = red flag); Scan with VirusTotal",
+1/28/2025,r/sims4cc,https://www.reddit.com/r/sims4cc/comments/1ibtjz9/,Sims after Dark discord <Mod warning>,Did you download it and scan at virus total?,Scan with VirusTotal,1
+12/3/2024,r/sims4cc,https://www.reddit.com/r/sims4cc/comments/1h5jsg4/,Is tsr decently safe?,"Tsr seems relatively safe nowadays but I don’t recommend getting a VIP or investing money, since I’ve heard people having trouble cancelling the service again. You’d still be perfectly fine downloading from it, but I mostly stick to Patreon myself too",Stick to trusted/known sites,8
+12/3/2024,r/sims4cc,https://www.reddit.com/r/sims4cc/comments/1h5jsg4/,Is tsr decently safe?,"I often download cc from there free, but only package files. Captcha and waiting seconds before downloads apart, I've always found it good.","Check file types (.package = CC, scripts = red flag)",2
+11/12/2024,r/sims4cc,https://www.reddit.com/r/sims4cc/comments/1gpwmdv/,Modding Safely / Malware / Modguard,"[Original post] I noticed there’s no pinned discussion about this here, so in case anyone didn’t know, the Sims modding community has had some pretty rough instances of modders’ accounts being hacked to upload viruses in place of their CC. This has happened on a few different popular modding sites. And I’m not just talking about adware, these viruses can steal your info and really mess things up for you!
+
+But don’t freak out, there are some smart people on this issue and taking precautions.
+
+I’m in a Discord called Sims After Dark (link below):
+https://discord.gg/simsafterdark
+And these guys have been AMAZING at catching and reporting these instances. I have @everyone notifications on so I’m alerted immediately if the community finds a malicious mod!
+
+They suggest using MODGUARD by TwistedMexi. Here is what she says on the download page, with the link immediately after:
+
+“Some of you may be aware of the recent events in the community, involving someone accessing modder accounts and ""updating"" their mod files with a virus downloader.
+If you aren't aware, then The Sims After Dark discord has quite a few announcements covering what has been breached so far, what the virus does, and what steps you need to take if you were affected. Here is a page from their site covering the topic. I'd recommend taking a look
+It's become clear this isn't going to be a one-and-done thing, as more breaches have occurred over the last week. In response, I have created a new mod to counter it.
+ModGuard blocks common virus vectors, tracks the mod file that attempted to download it, notifies you, and shares the mod name with our team so compromised modder accounts can be notified as soon as possible.
+This will help not just protect you, but to protect everyone else by minimizing the time compromised downloads remain available.Think of ModGuard as a safety net:
+I'd like to emphasize that all hacks and anti-hack tools are a cat-and-mouse game. There is always potential for a workaround to pop up. As such, please continue to use discretion when downloading mods, especially from small or unknown modders. In addition, be skeptical of any mods that suddenly ""update"" without providing detailed notes on what the update is for. Be on the lookout for imposter accounts as well. If the name is mispelled, or the account is new, for a modder you know has been around for a long time, it's likely an imposter.
+This is going straight to public release of course, as the community needs a tool quick to prevent the spr","Use ModGuard; Follow community alerts (Discord, Sims After Dark, EA list); Check file types (.package = CC, scripts = red flag)",
+11/12/2024,r/sims4cc,https://www.reddit.com/r/sims4cc/comments/1gpqhpx/,Safe place to download cc,"i just downloaded a bunch of stuff and yes curse forge is safe but still be careful I learned that the hard way (I had got 7 harmful viruses for not being careful while looking for mods) and if you're looking for cc go to Patreon or TSR also littlemssam has some great mods so does twisted mexi but still be careful anything can happen but nothing has happened to me since well..... BUT a mod that's pretty god in my opinions the sims realist mod and its free you have to press ""no thanks just take me to the downloads""
+
+also, for cc it does not matter when it was last updated but some can be broken but for mods it matters so try to get mods that were recently updated",Stick to trusted/known sites,0
+9/20/2024,r/sims4cc,https://www.reddit.com/r/sims4cc/comments/1flkl0q/,Did i download a virus?,delete the file and run an anti-virus check. it seems like a pop-up downloaded something to your computer rather than the file.,"Remediation (delete, scan, change passwords, reinstall)",122
+9/20/2024,r/sims4cc,https://www.reddit.com/r/sims4cc/comments/1flkl0q/,Did i download a virus?,"The thing with sites like these is the real download link can be ""hidden"" in a way. Look and see if you can find the real link, delete that download and then run a check.","Check link destination before clicking; Remediation (delete, scan, change passwords, reinstall)",60
+9/20/2024,r/sims4cc,https://www.reddit.com/r/sims4cc/comments/1flkl0q/,Did i download a virus?,"Tbh, i don't think a simple ""check"" with basic antivirus will do the trick. Especially if its a trojan 
+Just a few months ago i downloaded one of the biggest malware/trojan whatever it was and none of the antivirus even recognized it. It had full on admin access to everything and i couldn't do anything about it. Lost my 300gb of cc that I've been collecting and updating since 2014.
+I obviously hope you don't deal with any of it, and im not trying to scare you, just telling you to be careful","Remediation (delete, scan, change passwords, reinstall); Notes limits of a tool/platform",23
+9/20/2024,r/sims4cc,https://www.reddit.com/r/sims4cc/comments/1flkl0q/,Did i download a virus?,don't go into weird sites to download cc. It's dangerous and not worth the risk. the vault and kemono party with an adblocker does the thing,Stick to trusted/known sites; Ad blocker / avoid AdFly-Linkvertise,22
+9/5/2024,r/sims4cc,https://www.reddit.com/r/sims4cc/comments/1f9cpsh/,downloading cc,"You can get modguard mod by Tmex, it will let you know if any ccs are viruses or not and it prevents them from executing anything. As for safe websites all i can recommend 100% is patreon, maybe the sims 4 resource, sims file share and others, but don't count on it. I never encountered any virus problem from any site thankfully",Use ModGuard; Stick to trusted/known sites,4
+9/5/2024,r/sims4cc,https://www.reddit.com/r/sims4cc/comments/1f9cpsh/,downloading cc,"I avoid simsdom and adfly ,but having modguard by twistedmexi is a good help",Avoid specific sites; Ad blocker / avoid AdFly-Linkvertise; Use ModGuard,2
+9/5/2024,r/sims4cc,https://www.reddit.com/r/sims4cc/comments/1f9cpsh/,downloading cc,"Pick up an antivirus such as Avast or something similar, and make sure you get an ad blocker. I'd avoid any Linkvertise (also referred to by it's previous name, Adfly) links, but with an ad blocker you should be fine. You can also paste linkvertise urls into Bypass.City to bypass them.
+
+You're honestly pretty safe as long as you have an anti-virus and Tmex's Mod guard is good to have too.
+
+If you're especially cautious, stick to The Sims Resource and patreon.
+
+All cc will always be .package files which can't have viruses embedded in them afaik. Mods are usually packages and sometimes .ts4script files. Mod gaurd prevents script files from running viruses.
+
+Also remember that a lot of big cc creators do this for a living, usually on patreon. Giving you a virus would be career ending for them, they really have no incentive to do so.",Use antivirus/anti-malware; Ad blocker / avoid AdFly-Linkvertise,1
+8/31/2024,r/sims4cc,https://www.reddit.com/r/sims4cc/comments/1f5ver9/,What virus protection do you use to download your mods and cc? Even if it's a secure website I still want some type of antivirus program.,[Original post] Since there was a massive attack with spreading viruses through mods several months ago you have to wonder when will it happen again? Even if I am visiting a secure website I like to be protected. I had trials for Malaware Bytes but that expired and now have another trial for bitdefender. I was also using this other one but that also expired. I use my husband's laptop because its better for gaming but my personal laptops have virus protection on it thanks to my uncle. I know he won't cover another laptop so I'm trying to determine if I should get Malaware Bytes or Bitdefender or something else for my husband's since I'm constantly finding and downloading CC or mods.,Use antivirus/anti-malware,
+8/31/2024,r/sims4cc,https://www.reddit.com/r/sims4cc/comments/1f5ver9/,What virus protection do you use to download your mods and cc? Even if it's a secure website I still want some type of antivirus program.,"I would personally just stick with malwarebytes, it's the only one Ive used for years now - I torrent, pirate, use keygens, cracks, patches, direct downloads - everything and I've never had one issue. 
+
+
+It's good to have a defence but windows defender itself isnt bad at all. I find larger applicAtions (bit defender for example) heavy and really restricting and expensive.
+
+
+I've downloaded revo uninstaller and if you do a complete uninstall of malwarebytes you can just keep installing the 30 day free trial demo.
+
+
+Also
+https://simscommunity.info/2024/02/12/sims-4-mods-keep-safe-information/#what-do-i-do-if-i-have-downloaded-these-mods
+
+
+Only certain mods were affected, there is loads of great info on this link regarding how to manage it - twisted mexi's mod guard is a good one to have, there is also a link to download an app that will look for this specific malware and tell you if you have it or not. 
+
+
+Another thing to remember is unless something drastically happens to these website - your main mod creators will not do this, the likes of daederpool, TMex and all similar creators will be safe always as long as you are using their correct sites - these people are your friends. 
+
+
+Stay away from TSR and you should be absolutely fine. ",Use antivirus/anti-malware,5
+8/31/2024,r/sims4cc,https://www.reddit.com/r/sims4cc/comments/1f5ver9/,What virus protection do you use to download your mods and cc? Even if it's a secure website I still want some type of antivirus program.,"I use Norton for general virus protection, but for mods and cc, I use TwistedMexi's ModGuard.",Use antivirus/anti-malware; Use ModGuard,5
+8/31/2024,r/sims4cc,https://www.reddit.com/r/sims4cc/comments/1f5ver9/,What virus protection do you use to download your mods and cc? Even if it's a secure website I still want some type of antivirus program.,"Just Windows Defender, plus I have TwistedMexi's ModGuard installed. I don't find the need for anything else. 
+
+That virus thing was massively overblown, as is the threat of viruses when downloading CC in general. It has ***never*** happened to me, in 25 years of downloading for this franchise. Ever. Use an adblocker for your browser, keep your antivirus (whatever you choose) up to date and you will be fine.",Use antivirus/anti-malware; Use ModGuard; Ad blocker / avoid AdFly-Linkvertise; Believes risk is low,5
+8/31/2024,r/sims4cc,https://www.reddit.com/r/sims4cc/comments/1f5ver9/,What virus protection do you use to download your mods and cc? Even if it's a secure website I still want some type of antivirus program.,"I use McAfee. It has no problem with me downloading cc, and tells me it always scans each file for viruses and malware. Never put it to test so I just take their word for it lol.",Use antivirus/anti-malware,2
+8/3/2024,r/sims4cc,https://www.reddit.com/r/sims4cc/comments/1eirznn/,Where can I download cc and mods without getting a virus?,"For mods, you can make sure to only use mods listed on Scarelt's Realm. They don't upload new creators for at least a month to check they're legit and then check the files as well for viruses.
+
+When it comes to CC...sorry I can't help you. I've been using CC since Sims 1 and I don't think I've ever got a virus from Sims custom content so it's not something I've ever thought about. All I can advise really is just stick to really well-known and trusted creators, rather than a specific website.","Use curated mod lists (e.g., Scarlet's Realm)",1
+6/27/2024,r/sims4cc,https://www.reddit.com/r/sims4cc/comments/1dptyyc/,Does Elliesimple hide viruses in cc?,It's just a Windows error. You can't put malware in .package files and also everything uploaded to the Vault is safe.,"Check file types (.package = CC, scripts = red flag)",1
+6/23/2024,r/sims4cc,https://www.reddit.com/r/sims4cc/comments/1dmyme1/,Safe Places to Download CC,"I'm a cc enthusiast, so I have a subscription for both TheSimsResource and SimsFinds/SimsDom. I also follow my favourite artists on Patreon and use CurseForge for their variety and easy update system. At times, I also enjoy going down the Pintrest rabbit hole after googling stuff (be it as general as ""sims 4 punk hair"" or specific as ""sims 4 Saw shirt for toddlers"").
+
+As for unpleasant surprises in downloaded files - if your web browser and/or OS don't warn you, TwistedMexi's modguard mod should do the trick. Good luck and enjoy! 💙",Stick to trusted/known sites,2
+6/23/2024,r/sims4cc,https://www.reddit.com/r/sims4cc/comments/1dmyme1/,Safe Places to Download CC,"I download wherever.  If you're worried, try this mod
+
+https://www.patreon.com/posts/modguard-mod-v1-98126153",Use ModGuard,1
+5/19/2024,r/sims4cc,https://www.reddit.com/r/sims4cc/comments/1cvxehy/,"CC, May Someone Inform Me?","Most of the time you’ll be fine , if your worried just make sure you only download from the creators page & links that go to the safe download sites such as simfileshare , google drive  etc.. 
+
+Don’t download any cc folders from other people 
+
+Also you can download the moadgaurd maleware protection mod by twistedmexi 
+
+It’s always a risk downloading in general but to make you feel a little better : I didn’t have an antivirus on my pc for like 3 years because I just forgot to renew it and between then and now I’ve downloaded like a lottttt of cc as you can imagine I play sims very often , and when I got it back on and scanned my pc , nothing was found. I was actually surprised cause I’m like what you described before , I’d download stuff from anywhere especially if it’s something I really wanted 😂",Download from original creator; Avoid reuploads & bulk CC folders; Use ModGuard,9
+5/19/2024,r/sims4cc,https://www.reddit.com/r/sims4cc/comments/1cvxehy/,"CC, May Someone Inform Me?","Honestly, the risk is hugely overstated. The fact that you downloaded without a care when you were a kid is proof of that. It wasn't a fluke - it's just not that dangerous. I have been downloading since the first game - that's 24 years now - and have never got a virus or anything nasty from it. 
+
+That said, there was a malware scare in the community a while back (6 months ago, maybe?) where some creators were impersonated and had malware versions of their mods updated to Curseforge. It was discovered pretty quickly and Twisted Mexi came up with ModGuard, which finds any infected CC you may end up with so you can get rid of it. With that and with some basic common sense measures (antivirus and an ad blocker on your browser), you should be fine.",Believes risk is low,8
+5/19/2024,r/sims4cc,https://www.reddit.com/r/sims4cc/comments/1cvxehy/,"CC, May Someone Inform Me?","99% of cc is safe. Viruses cannot be put into package files, which all CAS and build/buy items are. Most viruses comes from downloading from shady sites and people’s folders. If you’re downloading it from thesimsresource, simsfileshare, curseforge, and patreon — where almost all cc is hosted — you’ll be fine","Check file types (.package = CC, scripts = red flag); Stick to trusted/known sites; Believes risk is low",6
+5/19/2024,r/sims4cc,https://www.reddit.com/r/sims4cc/comments/1cvxehy/,"CC, May Someone Inform Me?",i have over 70GB of cc and have never gotten a single virus. if you don’t download from sketchy websites you should be fine.,Believes risk is low; Stick to trusted/known sites,5
+5/19/2024,r/sims4cc,https://www.reddit.com/r/sims4cc/comments/1cvxehy/,"CC, May Someone Inform Me?","Curseforge was most recently unwittingly host to the virus files that were uploaded under a false cmarNYC account.
+
+OP, if you can, try not avoid sites that don't allow you to download directly from the creator who made them. TSR and Curseforge are among these (although TSR might be safer since they actively moderate their files). I would stick to Patreons and Tumblrs where you can actually identify who you are downloading from.",Download from original creator; Avoid specific sites; Notes limits of a tool/platform,2
+3/6/2024,r/sims4cc,https://www.reddit.com/r/sims4cc/comments/1b7lia9/,What're the chances I got infected?,"If nothing was reported in the scan then you're fine, downloading an exe doesn't actually mean much if you didn't run it. Just keep using AdBlock and avoid sites that use adfly etc","Ad blocker / avoid AdFly-Linkvertise; Remediation (delete, scan, change passwords, reinstall)",8
+3/6/2024,r/sims4cc,https://www.reddit.com/r/sims4cc/comments/1b7lia9/,What're the chances I got infected?,"I'm not an expert, but TwistedMexi made a mod called [ModGuard](https://www.patreon.com/posts/98126153) to check for malware in the game. I'm not sure if it checks your whole computer, though. I believe it only  checks game files, so you might still want to download a proctor for your computer.",Use ModGuard,5
+3/6/2024,r/sims4cc,https://www.reddit.com/r/sims4cc/comments/1b7lia9/,What're the chances I got infected?,"You're probably fine, but definitely use an adblocker from now on, they're vital nowadays. Also, just wanted to mention that it's generally considered a bad idea to have multiple antivirus programs installed at the same time in the long run. There are multiple reasons for this including 1) it takes a toll on your PC and 2) they might interfere with each other and you end up with *less* protection than if you only ran one program. If you ran scans with each of them and they found nothing, you can uninstall them afterward and make sure whatever primary software you choose is enabled. (And in the future reinstall them as needed if you want a second opinion, as it were.) Good luck out there!",Ad blocker / avoid AdFly-Linkvertise,5
+3/1/2024,r/sims4cc,https://www.reddit.com/r/sims4cc/comments/1b3k96u/,😩🫣RECENT MALWARE THREAT!,"The malware scare was like a week to week and a half ago, most mods are cleared but just in case you can always download Twisted Mexi's Mod Gaurd, I wouldn't panic and delete it all since the malware was mainly in script mods","Use ModGuard; Check file types (.package = CC, scripts = red flag)",27
+3/1/2024,r/sims4cc,https://www.reddit.com/r/sims4cc/comments/1b3k96u/,😩🫣RECENT MALWARE THREAT!,You should check to make sure they are okay. Simsafterdark made a post of the mods with malware and provided instructions on how to check if you downloaded any. TwistedMexi created  ModGuard that will detect and alert you if you download any. Not sure if it will work on mods that are already downloaded though.,"Follow community alerts (Discord, Sims After Dark, EA list); Use ModGuard",9
+3/1/2024,r/sims4cc,https://www.reddit.com/r/sims4cc/comments/1b3k96u/,😩🫣RECENT MALWARE THREAT!,"Cc cannot be infected. So any package file is safe. 
+It was mods and script files. And most are now cleared. 
+If you download a hair and a script files come with it, delete the script file.","Check file types (.package = CC, scripts = red flag); Inspect zip contents before installing",3
+2/22/2024,r/sims4cc,https://www.reddit.com/r/sims4cc/comments/1axfdhs/,is it safe to download from ginkosims and wings on tsr?,"The only thing to worry about are script files. .package files are fine. TwistedMexi created a ""mod"" that can and will scan and detect harmful files you can read about it and get it [here](https://www.patreon.com/posts/modguard-mod-v1-98126153).","Check file types (.package = CC, scripts = red flag); Use ModGuard",7
+2/15/2024,r/sims4cc,https://www.reddit.com/r/sims4cc/comments/1ara2z4/,Cc malware,"CC is fine to download. You can't hide malware in a package file. Mods however, also everything with a script file can contain malware.","Check file types (.package = CC, scripts = red flag)",2
+2/15/2024,r/sims4cc,https://www.reddit.com/r/sims4cc/comments/1ara2z4/,Cc malware,If you are worried about downloading CC and mods you can use [this](https://www.patreon.com/posts/modguard-mod-v1-98126153).,Use ModGuard,1
+2/15/2024,r/sims4cc,https://www.reddit.com/r/sims4cc/comments/1ara2z4/,Cc malware,"If you are a PC user, I would avoid TSR, MTS, and Curseforge for the time being. Only download from direct sources where creators are in control of their own work, eg Patreon.",Download from original creator; Avoid specific sites,1
+2/14/2024,r/sims4cc,https://www.reddit.com/r/sims4cc/comments/1aqkkxv/,What’s the score with downloading mods atm after the CurseForge / TSR / ModTheSims situation?,"To my knowledge, CC should be fine to download, since the infected files were ts4script files and not package files. There also hasn't been any update to the [list of infected mods](https://answers.ea.com/t5/Mod-CC-Issues/CURRENT-ISSUE-Malicous-Script-Mods/td-p/13469910) for a while.","Check file types (.package = CC, scripts = red flag); Follow community alerts (Discord, Sims After Dark, EA list)",5
+2/14/2024,r/sims4cc,https://www.reddit.com/r/sims4cc/comments/1aqkkxv/,What’s the score with downloading mods atm after the CurseForge / TSR / ModTheSims situation?,"I was oblivious to this issue until today. And I’ve downloaded several mods in the last few days, most from curseforge. Ran a quick scan several times on my laptop and on the mods file and everything is ok thankfully. And did that windows + r that was suggested to check my app data on internet explorer. I don’t have any files to even open up on there.","Use antivirus/anti-malware; Remediation (delete, scan, change passwords, reinstall)",1
+2/9/2024,r/thesims,https://www.reddit.com/r/thesims/comments/1ambotz/,[MALWARE] Please install Mod Guard from TwistedMexi,"[Original post] **Download Link below :**
+
+[**https://www.patreon.com/posts/98126153**](https://www.patreon.com/posts/98126153)
+
+Available for immediate download for everyone.
+
+TwistedMexi is a trusted modder and creator or TOOL and Better Build and Buy.
+
+**Copy paste from TwistedMexi's Patreon :**
+
+*Some of you may be aware of the recent events in the community, involving someone accessing modder accounts and ""updating"" their mod files with a virus downloader.*
+
+*If you aren't aware, then The Sims After Dark discord has quite a few announcements covering what has been breached so far, what the virus does, and what steps you need to take if you were affected.* [*Here is a page*](https://simsafterdark.com/malware-warning/) *from their site covering the topic. I'd recommend taking a look*
+
+*It's become clear this isn't going to be a one-and-done thing, as more breaches have occurred over the last week. In response, I have created a new mod to counter it.*
+
+***ModGuard blocks common virus vectors, tracks the mod file that attempted to download it, notifies you, and shares the mod name with our team so compromised modder accounts can be notified as soon as possible.***
+
+*This will help not just protect you, but to protect everyone else by minimizing the time compromised downloads remain available.*
+
+***Think of ModGuard as a safety net:***
+
+*I'd like to emphasize that all hacks and anti-hack tools are a cat-and-mouse game. There is always potential for a workaround to pop up. As such,* ***please continue to use discretion*** *when downloading mods, especially from small or unknown modders. In addition, be skeptical of any mods that suddenly ""update"" without providing detailed notes on what the update is for. Be on the lookout for imposter accounts as well. If the name is mispelled, or the account is new, for a modder you know has been around for a long time, it's likely an imposter.*
+
+*This is going straight to public release of course, as the community needs a tool quick to prevent the spread of this and other viruses.*
+
+*It also goes without saying:M****ake sure you only ever download ModGuard from my official platforms - Patreon,*** [***TwistedMexi.com***](http://twistedmexi.com/)***, TwistedMexi on CurseForge.***
+
+## Features:
+
+* **Prevents common virus vectors.**
+* **Finds the responsible mod**
+* **Notifies the user of the compromised mod.**
+* **Alerts our team of the compromised mod.**
+
+&#x200B;","Use ModGuard; Follow community alerts (Discord, Sims After Dark, EA list)",
+2/8/2024,r/thesims,https://www.reddit.com/r/thesims/comments/1am4gpv/,"PLEASE DO NOT DOWNLOAD MODS OR CC FROM CURSEFORGE, TSR, OR MODTHESIMS FOR THE TIME BEING","I've just spent 3 hours reverse engineering this thing. If you're compromised, you'll know from the having a ""pynth"" directory in your %temp% folder, they'll also be a running python process spawned from a parent process called ""Updater.exe"".
+
+If you've run this, your best bet is to switch off your computer and reinstall windows. It's pernicious and steals everything of financial value.
+
+Block these domains at the router level if you're concerned:
+* cladrepublic.com (C&C server)
+* bestofmedia.xyz (downloads a discord script, injects the script into discord to message your friends and propagate the malware)
+* api.gofile.io (data exfiltration server)
+* oshi.at (data exfiltration server)
+
+The malware in question is called Akira. It can:
+* Take screenshots.
+* Copies info about your computer, your IP address (https://api.ipify.org), whether your system is running on a server IP (http://ip-api.com/line/?fields=hosting), geolocation (api.iplocation.net) etc.
+* Steal/Download any files under your %userprofile% directory.
+* Has anti virtual machine, anti packet sniffing defences. It even encrypts its traffic using its own certificate file.
+* Steals Steam app account info
+* Steals Telegram app login info
+* Installs an updater executable (reg add HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\Run /v updater /t REG_SZ /d Update.exe). This keeps the malware up-to-date and runs on startup.
+* Steals all login info, history, saved credit cards, cookies, auto-fill, etc from all modern web browsers. It does this by leveraging a Chromium instance!
+* Steals anything crypto related from all major web browser extensions and scans active clipboard for crypto credentials.
+* Scans clipboard for crypto addresses and sends them too
+* Logs any errors to a compromised wordpress website
+* A lot more scary things.
+
+All your data is packaged up in a zip file and sent to one of the exfiltration servers listed aboved.
+
+This post is mostly correct about the malware but it's missing a lot of detail:
+https://www.cyfirma.com/outofband/akira-stealer-an-undetected-python-based-info-stealer/","Remediation (delete, scan, change passwords, reinstall)",383
+2/8/2024,r/thesims,https://www.reddit.com/r/thesims/comments/1am4gpv/,"PLEASE DO NOT DOWNLOAD MODS OR CC FROM CURSEFORGE, TSR, OR MODTHESIMS FOR THE TIME BEING",UPDATE- if you or anyone you know did download the “social event unlimited time” mod Overwolf released a virus cleaner for it here https://github.com/overwolf/sims4-social-events-cleaner,"Remediation (delete, scan, change passwords, reinstall)",240
+2/8/2024,r/sims4cc,https://www.reddit.com/r/sims4cc/comments/1am6cwk/,ALERT: MALWARE is being spread through .ts4script files.,[Original post] [Image/link post],"Follow community alerts (Discord, Sims After Dark, EA list); Check file types (.package = CC, scripts = red flag); Use ModGuard",
+2/7/2024,r/sims4cc,https://www.reddit.com/r/sims4cc/comments/1aks58u/,Warning: Malicious mod on curseforge,"Unfortunately  like all things, curseforge too isn't perfect and people can modify the package file, slip in something malicious and curseforge would never flag it because it's Imbedded in the script or package file",Notes limits of a tool/platform,103
+2/7/2024,r/sims4cc,https://www.reddit.com/r/sims4cc/comments/1aks58u/,Warning: Malicious mod on curseforge,"Join sims after dark! This is the channel I got alerted from.
+They have received word from curseforge that measures are being taken to ensure this does not happen again!","Follow community alerts (Discord, Sims After Dark, EA list)",12
+1/31/2024,r/sims4cc,https://www.reddit.com/r/sims4cc/comments/1afv2ej/,is sacrificial mods safe?,"Sacrificial is a legit modder like people mentioned. A lot of his mods are updated, but Extreme Violance isn't one of them yet. It is true that the mod works still, **but** it can corrupt your save if you're unlucky because EA changed some tunings. I would wait until he releases the new update, which will probably happen in Feb/Mar.",Wait or play offline before updating after patches,7
+1/31/2024,r/sims4cc,https://www.reddit.com/r/sims4cc/comments/1afv2ej/,is sacrificial mods safe?,"all of Sacrificial's mods are totally safe, been using his mods for years now and it's always one the first creators I go to when I re-install the game or get a new pc. I have no idea ab the updates so I would just check their site since they most times mention when something can cause problems but u could also always just look up what mods are still compatible with the latest patch and which ones  need to be updated. That's what I do each big update to prevent crashes. :)","Stick to trusted/known sites; Follow community alerts (Discord, Sims After Dark, EA list)",2
