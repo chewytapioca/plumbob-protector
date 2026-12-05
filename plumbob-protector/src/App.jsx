@@ -1,52 +1,42 @@
 import { useEffect, useState } from 'react'
 import './App.css'
 import {
-  CSF,
-  CSF_LEGEND,
+  PAGES,
+  CSF_TAG,
   WHY_RISK,
-  REPORTED,
+  CSF_CARDS,
+  INSTALL_STEPS,
+  MODS_PATH,
+  FILE_RULES,
   FILE_TYPES,
   CHECKLIST,
-  PRACTICES,
+  SOURCES,
   PATHS,
-  THREATS,
   RESOURCES,
   FOR_CREATORS,
-} from './data.js'
+} from './data.jsx'
 
-const PAGES = [
-  { id: 'home', nav: 'Home' },
-  { id: 'before', nav: 'Before you download' },
-  { id: 'fix', nav: 'Troubleshooting' },
-  { id: 'resources', nav: 'Resources' },
-]
-
-const STORAGE_KEY = 'pp-checklist-v2'
+const STORAGE_KEY = 'pp-checklist-v3'
 
 /* ---------- little stitched decorations ---------- */
 
-function Plumbob({ size = 28, fill = '#7FA373', center = '#FFFDF7', className = '' }) {
-  const petals = [
-    [50, 16.4],
-    [76.27, 29.05],
-    [82.76, 57.48],
-    [64.58, 80.27],
-    [35.42, 80.27],
-    [17.24, 57.48],
-    [23.73, 29.05],
-  ]
+const PETALS = [
+  [50, 16.4],
+  [76.27, 29.05],
+  [82.76, 57.48],
+  [64.58, 80.27],
+  [35.42, 80.27],
+  [17.24, 57.48],
+  [23.73, 29.05],
+]
+
+function Plumbob({ size = 28, fill = '#7FA373', center = '#FFFDF7', className, style }) {
   return (
-    <svg
-      className={className}
-      width={size}
-      height={size}
-      viewBox="0.4 0.4 99.2 99.2"
-      aria-hidden="true"
-    >
+    <svg className={className} style={style} width={size} height={size} viewBox="0.4 0.4 99.2 99.2" aria-hidden="true">
       <g fill={fill}>
         <circle cx="50" cy="50" r="30" />
-        {petals.map(([cx, cy]) => (
-          <circle key={`${cx}-${cy}`} cx={cx} cy={cy} r="15.6" />
+        {PETALS.map(([cx, cy]) => (
+          <circle key={cx + '-' + cy} cx={cx} cy={cy} r="15.6" />
         ))}
       </g>
       <circle cx="50" cy="50" r="15.8" fill={center} />
@@ -54,16 +44,9 @@ function Plumbob({ size = 28, fill = '#7FA373', center = '#FFFDF7', className = 
   )
 }
 
-function Sprig({ size = 40, rotate = 0, className = 'sprig' }) {
+function Sprig({ size = 40, style }) {
   return (
-    <svg
-      className={className}
-      width={size}
-      height={size}
-      viewBox="0 0 24 24"
-      aria-hidden="true"
-      style={{ transform: `rotate(${rotate}deg)` }}
-    >
+    <svg className="sprig" width={size} height={size} viewBox="0 0 24 24" aria-hidden="true" style={style}>
       <path d="M12 22 C12 15 12 9 12 3" stroke="#7FA373" strokeWidth="1.4" fill="none" strokeLinecap="round" />
       <ellipse cx="8.6" cy="9" rx="3.2" ry="1.7" transform="rotate(-35 8.6 9)" fill="#B9D3AE" />
       <ellipse cx="15.4" cy="12" rx="3.2" ry="1.7" transform="rotate(35 15.4 12)" fill="#B9D3AE" />
@@ -72,71 +55,96 @@ function Sprig({ size = 40, rotate = 0, className = 'sprig' }) {
   )
 }
 
-function Sparkle({ size = 20, fill = '#9DB892', style }) {
+function Sparkle({ size, fill, style }) {
   return (
     <svg width={size} height={size} viewBox="0 0 24 24" aria-hidden="true" style={style}>
-      <path
-        d="M12 1.5c.6 5.6 4.9 9.9 10.5 10.5-5.6.6-9.9 4.9-10.5 10.5C11.4 16.9 7.1 12.6 1.5 12 7.1 11.4 11.4 7.1 12 1.5z"
-        fill={fill}
-      />
+      <path d="M12 1.5c.6 5.6 4.9 9.9 10.5 10.5-5.6.6-9.9 4.9-10.5 10.5C11.4 16.9 7.1 12.6 1.5 12 7.1 11.4 11.4 7.1 12 1.5z" fill={fill} />
     </svg>
   )
 }
 
-function Csf({ k }) {
-  return <span className={`csf csf-${k}`}>{CSF[k]}</span>
-}
-
-function Cite({ source }) {
+function Kao({ children, size = 20, className = '' }) {
   return (
-    <p className="cite">
-      <a href={source.url} target="_blank" rel="noreferrer">
-        {source.text}
-      </a>
-    </p>
+    <span className={'kao ' + className} style={{ fontSize: size }} aria-hidden="true">
+      {children}
+    </span>
   )
 }
 
-/* ---------- flip card ---------- */
-
-function FlipCard({ tone = 'safe', kao, heading, verdict, front, csf, backTitle, back, quote, source }) {
-  const [flipped, setFlipped] = useState(false)
-
+function CsfTag({ csf, small }) {
+  const [bg, fg] = CSF_TAG[csf]
   return (
-    <div className={`flip ${flipped ? 'on' : ''}`}>
-      <div className="flip-inner">
-        <div className={`face front stitch tone-${tone}`} aria-hidden={flipped}>
-          <span className="kao">{kao}</span>
-          <h3 className="mono">{heading}</h3>
-          {verdict ? <span className={`verdict v-${tone}`}>{verdict}</span> : null}
-          <p>{front}</p>
-          <div className="face-foot">
-            {csf ? <Csf k={csf} /> : <span />}
-            <button type="button" className="flip-btn" onClick={() => setFlipped(true)} tabIndex={flipped ? -1 : 0}>
-              <span aria-hidden="true">↻</span> Read the details
-            </button>
-          </div>
-        </div>
+    <span className={'csf' + (small ? ' small' : '')} style={{ background: bg, color: fg }}>
+      {csf}
+    </span>
+  )
+}
 
-        <div className={`face back stitch tone-${tone}`} aria-hidden={!flipped}>
-          <span className="back-tag mono">{heading}</span>
-          <h4>{backTitle}</h4>
-          <ul>
-            {back.map((line) => (
-              <li key={line.slice(0, 24)}>{line}</li>
-            ))}
-          </ul>
-          {quote ? <p className="pull">{quote}</p> : null}
-          {source ? <Cite source={source} /> : null}
-          <div className="face-foot">
-            <span />
-            <button type="button" className="flip-btn" onClick={() => setFlipped(false)} tabIndex={flipped ? 0 : -1}>
-              <span aria-hidden="true">↺</span> Back
-            </button>
-          </div>
-        </div>
-      </div>
+const VERDICT_ICON = {
+  safe: <polyline points="20 6 9 17 4 12" />,
+  caution: (
+    <>
+      <path d="M12 9v4M12 17h.01" />
+      <path d="M10.3 3.9 1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0z" />
+    </>
+  ),
+  danger: (
+    <>
+      <line x1="18" y1="6" x2="6" y2="18" />
+      <line x1="6" y1="6" x2="18" y2="18" />
+    </>
+  ),
+}
+
+function Verdict({ tone, children }) {
+  return (
+    <span className={'verdict v-' + tone}>
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="3" aria-hidden="true">
+        {VERDICT_ICON[tone]}
+      </svg>
+      <span>{children}</span>
+    </span>
+  )
+}
+
+function PageLink({ to, go, className, children, ...rest }) {
+  return (
+    <a
+      className={className}
+      href={'#' + to}
+      onClick={(e) => {
+        e.preventDefault()
+        go(to)
+      }}
+      {...rest}
+    >
+      {children}
+    </a>
+  )
+}
+
+function PageHead({ step, title, kao, children }) {
+  return (
+    <div className="page-head">
+      <p className="eyebrow mono">
+        <Plumbob size={18} />
+        <span>step {step}</span>
+        <Plumbob size={18} />
+      </p>
+      <h1 className="mono heading">
+        <span>{title}</span>
+        <Kao size={30}>{kao}</Kao>
+      </h1>
+      <p className="lede">{children}</p>
     </div>
+  )
+}
+
+function H2({ id, children, size }) {
+  return (
+    <h2 id={id} className="mono heading" style={size ? { fontSize: size } : undefined}>
+      {children}
+    </h2>
   )
 }
 
@@ -146,32 +154,16 @@ function Nav({ page, go }) {
   return (
     <header className="site-head">
       <nav className="nav" aria-label="Main">
-        <a
-          className="brand"
-          href="#home"
-          onClick={(e) => {
-            e.preventDefault()
-            go('home')
-          }}
-        >
+        <PageLink to="home" go={go} className="brand">
           <Plumbob size={28} />
           <span className="mono brand-name">plumbob protector</span>
-          <span className="kao tiny" aria-hidden="true">˖⁺‧₊˚</span>
-        </a>
+          <Kao size={14}>˖⁺‧₊˚</Kao>
+        </PageLink>
         <div className="nav-links">
           {PAGES.map((p) => (
-            <a
-              key={p.id}
-              className={`nl ${page === p.id ? 'here' : ''}`}
-              href={`#${p.id}`}
-              aria-current={page === p.id ? 'page' : undefined}
-              onClick={(e) => {
-                e.preventDefault()
-                go(p.id)
-              }}
-            >
+            <PageLink key={p.id} to={p.id} go={go} className="nl" aria-current={page === p.id ? 'page' : undefined}>
               {p.nav}
-            </a>
+            </PageLink>
           ))}
         </div>
       </nav>
@@ -187,10 +179,7 @@ function Foot() {
           <Plumbob size={20} />
           <span>Plumbob Protector · Stephanie Lee &amp; Christina Nguyen · INFO 410, Autumn 2026</span>
         </span>
-        <span className="foot-bit">
-          <span>Student project. Not affiliated with EA or Maxis.</span>
-          <span className="kao" aria-hidden="true">(｡•ᴗ•｡)</span>
-        </span>
+        <span>Student project, not affiliated with EA or Maxis.</span>
       </div>
     </footer>
   )
@@ -204,23 +193,52 @@ function Hoop() {
       <div className="hoop">
         <div className="hoop-ring" />
         <div className="hoop-dash" />
-        <Plumbob size={64} fill="#FFFFFF" center="#9DB892" className="hp hp1" />
-        <Plumbob size={44} className="hp hp2" />
-        <Plumbob size={52} fill="#FFFFFF" center="#9DB892" className="hp hp3" />
-        <Plumbob size={36} fill="#9DB892" className="hp hp4" />
+        <Plumbob size={64} fill="#FFFFFF" center="#9DB892" className="abs" style={{ left: 62, top: 70 }} />
+        <Plumbob size={44} className="abs" style={{ left: 170, top: 58 }} />
+        <Plumbob size={52} fill="#FFFFFF" center="#9DB892" className="abs" style={{ left: 150, top: 150 }} />
+        <Plumbob size={36} fill="#9DB892" className="abs" style={{ left: 84, top: 170 }} />
+        <Sprig size={46} style={{ position: 'absolute', left: 118, top: 112, transform: 'rotate(-15deg)' }} />
+        <Sprig size={40} style={{ position: 'absolute', left: 200, top: 120, transform: 'rotate(25deg)' }} />
+        <Sprig size={40} style={{ position: 'absolute', left: 52, top: 128, transform: 'rotate(-30deg)' }} />
         <span className="hoop-kao mono" aria-hidden="true">(｡•ᴗ•｡)</span>
-        <Sparkle size={26} style={{ position: 'absolute', left: 238, top: 26 }} />
+        <Sparkle size={26} fill="#9DB892" style={{ position: 'absolute', left: 238, top: 26 }} />
         <Sparkle size={16} fill="#B9D3AE" style={{ position: 'absolute', left: 30, top: 236 }} />
       </div>
     </div>
   )
 }
 
-function Home({ go }) {
-  const peak = Math.max(...REPORTED.rows.map((r) => r.count))
-
+function CsfFlip({ card }) {
+  const [on, setOn] = useState(false)
   return (
-    <>
+    <button
+      type="button"
+      className={'csfc' + (on ? ' on' : '')}
+      aria-pressed={on}
+      aria-label={card.csf + ': ' + card.front + '. Flip for what it means'}
+      onClick={() => setOn(!on)}
+    >
+      <span className="flipper">
+        <span className="face front">
+          <CsfTag csf={card.csf} />
+          <span className="csfc-title">{card.front}</span>
+          <span className="csfc-hint">
+            <span aria-hidden="true">↻</span>
+            <span>What it means</span>
+          </span>
+        </span>
+        <span className="face back">
+          <CsfTag csf={card.csf} />
+          <span className="csfc-body">{card.back}</span>
+        </span>
+      </span>
+    </button>
+  )
+}
+
+function Home({ go }) {
+  return (
+    <main className="main home">
       <section className="hero">
         <div className="hero-text">
           <p className="eyebrow mono">
@@ -228,95 +246,217 @@ function Home({ go }) {
             <span>a safe-modding guide for simmers</span>
             <Plumbob size={18} />
           </p>
-          <h1 className="mono">
-            Mod your game without the scary surprises{' '}
-            <span className="kao h-kao" aria-hidden="true">(ᵔᴥᵔ)</span>
+          <h1 className="mono hero-title">
+            Mod your game without the scary{' '}
+            <span className="nowrap">
+              surprises <Kao size={30} className="h-kao">(ᵔᴥᵔ)</Kao>
+            </span>
           </h1>
-          <p className="lede">
-            A friendly guide to downloading Sims mods and CC safely, fixing your game when something
-            breaks, and finding the community tools you can trust.
+          <p className="lede hero-lede">
+            A beginner-friendly guide to safely downloading Sims mods and custom content (CC), fixing your game if
+            something breaks, and finding community resources that you can trust.
           </p>
           <div className="btn-row">
-            <button type="button" className="btn btn-primary" onClick={() => go('before')}>
+            <PageLink to="basics" go={go} className="btn btn-primary">
               <span>New to mods? Start here</span>
               <span className="spark" aria-hidden="true">✧</span>
-            </button>
-            <button type="button" className="btn btn-secondary" onClick={() => go('fix')}>
+            </PageLink>
+            <PageLink to="fix" go={go} className="btn btn-secondary">
               <span>Something broke?</span>
-            </button>
+            </PageLink>
           </div>
         </div>
         <Hoop />
       </section>
 
-      <section className="panel meadow wig-host" aria-labelledby="why">
-        <Sprig size={40} rotate={-20} className="sprig corner-sprig" />
-        <h2 id="why" className="mono">
-          Why mods carry security risks{' '}
-          <span className="kao" aria-hidden="true">˚₊‧꒰ა ✧ ໒꒱ ‧₊˚</span>
-        </h2>
-        <div className="grid-3">
-          {WHY_RISK.map((card) => (
-            <div className="wig stitch mini" key={card.title}>
+      <section className="panel meadow wig-host why" aria-labelledby="why">
+        <Sprig size={40} style={{ position: 'absolute', left: 20, top: -18, transform: 'rotate(-20deg)' }} />
+        <H2 id="why" size={32}>
+          <span>Why mods carry security risks</span>
+          <Kao>˚₊‧꒰ა ✧ ໒꒱ ‧₊˚</Kao>
+        </H2>
+        <div className="grid-why">
+          {WHY_RISK.map((c) => (
+            <div className="wig card" key={c.title}>
               <Plumbob size={26} className="pin" />
-              <span className="kao" aria-hidden="true">{card.kao}</span>
-              <h3>{card.title}</h3>
-              <p>{card.body}</p>
+              <Kao>{c.kao}</Kao>
+              <h3>{c.title}</h3>
+              <p>{c.body}</p>
             </div>
           ))}
         </div>
       </section>
 
-      <section className="panel card-panel" aria-labelledby="csf">
-        <h2 id="csf" className="mono">
-          How to read this guide <Plumbob size={26} />
-        </h2>
-        <p className="muted">
-          Every tip is tagged with one of the five functions of the NIST Cybersecurity Framework,
-          the same model security teams use.
-        </p>
-        <div className="grid-5">
-          {CSF_LEGEND.map((row) => (
-            <div className="chip" key={row.key}>
-              <Csf k={row.key} />
-              <span className="chip-blurb">{row.blurb}</span>
-              <span className="kao tiny" aria-hidden="true">{row.kao}</span>
-            </div>
+      <section className="panel outline" aria-labelledby="csf">
+        <div className="stack-8">
+          <H2 id="csf">
+            <span>How to read this guide</span>
+            <Plumbob size={26} />
+          </H2>
+          <p className="muted">
+            Each tip is tagged with one of the five functions of the NIST Cybersecurity Framework (CSF), which is the
+            same model that security teams use to protect their systems. Flip a card to see what each one means!
+          </p>
+        </div>
+        <div className="grid-csf">
+          {CSF_CARDS.map((c) => (
+            <CsfFlip key={c.csf} card={c} />
           ))}
         </div>
       </section>
+    </main>
+  )
+}
 
-      <section className="panel card-panel" aria-labelledby="found">
-        <h2 id="found" className="mono">
-          What players reported <span className="kao" aria-hidden="true">(・o・)</span>
-        </h2>
-        <p className="muted">
-          We coded {REPORTED.total} posts from r/thesims, r/ModTheSims4, r/sims4cc, r/Sims4 and
-          r/thesimscc, then tagged what happened in each.
-        </p>
-        <div className="stats">
-          {REPORTED.rows.map((row) => (
-            <div className={`stat ${row.calm ? 'calm' : ''}`} key={row.tag}>
-              <span className="stat-name">{row.tag}</span>
-              <div className="meter">
-                <span style={{ width: `${(row.count / peak) * 100}%` }} />
+/* ---------- new to mods ---------- */
+
+function FileCard({ f }) {
+  const [on, setOn] = useState(false)
+  return (
+    <div className={'filecard' + (on ? ' on' : '')}>
+      <div className="flipper">
+        <div className="face front" aria-hidden={on}>
+          <div className="filecard-top">
+            <code className="ext">{f.ext}</code>
+            <Kao size={16}>{f.kao}</Kao>
+          </div>
+          <Verdict tone={f.tone}>{f.verdict}</Verdict>
+          <p className="filecard-front">{f.front}</p>
+          <button type="button" className="btn btn-secondary btn-sm" aria-expanded={on} tabIndex={on ? -1 : 0} onClick={() => setOn(true)}>
+            <span aria-hidden="true">↻</span>
+            <span>Read the details</span>
+          </button>
+        </div>
+        <div className="face back" aria-hidden={!on}>
+          <div className="filecard-top">
+            <code className="ext small">{f.ext}</code>
+            <Verdict tone={f.tone}>{f.verdict}</Verdict>
+          </div>
+          <ul>
+            {f.back.map((line, i) => (
+              <li key={i}>{line}</li>
+            ))}
+          </ul>
+          <button type="button" className="btn btn-secondary btn-sm back-btn" tabIndex={on ? 0 : -1} onClick={() => setOn(false)}>
+            <span aria-hidden="true">↺</span>
+            <span>Back</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  )
+}
+
+function Basics({ go }) {
+  const [os, setOs] = useState('win')
+  return (
+    <main className="main page">
+      <PageHead step={1} title="New to mods?" kao="(｡•ᴗ•｡)">
+        Mods and CC take a few minutes to set up. Here’s how to unzip a download, where to put files, and which file
+        types are normal.
+      </PageHead>
+
+      <section className="stack-18" aria-labelledby="install">
+        <div className="split">
+          <H2 id="install">
+            <span>Install a mod in 5 steps</span>
+            <Plumbob size={24} />
+          </H2>
+          <div className="os-toggle" role="group" aria-label="Your computer">
+            {[
+              ['win', 'Windows'],
+              ['mac', 'Mac'],
+            ].map(([id, label]) => (
+              <button key={id} type="button" className="btn btn-secondary os-btn" aria-pressed={os === id} onClick={() => setOs(id)}>
+                {label}
+              </button>
+            ))}
+          </div>
+        </div>
+        <ol className="install-steps">
+          {INSTALL_STEPS.map((s, i) => (
+            <li key={s.title}>
+              <span className="num-circle mono" aria-hidden="true">{i + 1}</span>
+              <div className="stack-4">
+                <h3>{s.title}</h3>
+                <p>
+                  {s.body(os)}
+                  {s.path ? (
+                    <>
+                      {' '}
+                      <code className="inline-code">{MODS_PATH[os]}</code>
+                    </>
+                  ) : null}
+                </p>
               </div>
-              <b className="mono">{row.count}</b>
-            </div>
+            </li>
           ))}
+        </ol>
+      </section>
+
+      <section className="panel meadow wig-host stack-18" aria-labelledby="where">
+        <Sprig size={40} style={{ position: 'absolute', right: 28, top: -18, transform: 'rotate(18deg)' }} />
+        <H2 id="where">
+          <span>Where files go</span>
+          <Kao>(・ω・)ノ</Kao>
+        </H2>
+        <div className="where-grid">
+          <div
+            className="tree mono"
+            role="img"
+            aria-label="Folder layout: The Sims 4 folder contains Mods. Mods holds Resource.cfg, which the game makes, and a folder per creator. Package files can sit up to five folders deep. Script files can sit at most one folder deep. Zip files must be unzipped first."
+          >
+            {'The Sims 4/\n└─ Mods/\n   ├─ Resource.cfg\n   ├─ CreatorName/\n   │  ├─ hair.package   '}
+            <span className="t-ok">✓ Up to 5 folders deep</span>
+            {'\n   │  └─ mod.ts4script  '}
+            <span className="t-warn">! 1 folder deep max</span>
+            {'\n   └─ cool-set.zip      '}
+            <span className="t-bad">✗ Unzip it first</span>
+          </div>
+          <div className="stack-10">
+            {FILE_RULES.map((r) => (
+              <div className="rule" key={r.ext}>
+                <p>
+                  <b>{r.ext}</b> {r.body}
+                </p>
+              </div>
+            ))}
+          </div>
         </div>
         <p className="muted small">
-          These are posts people chose to write, so they show what gets reported, not how often
-          problems really happen. A post with two tags counts in both rows.
+          Playing The Sims 3? Package files go in Mods/Packages instead. You may also see .sims3pack files, which install
+          through the launcher.
         </p>
       </section>
-    </>
+
+      <section className="stack-18" aria-labelledby="files-h" id="files">
+        <H2 id="files-h">
+          <span>File-type cheat sheet</span>
+          <Plumbob size={24} />
+        </H2>
+        <p className="muted">Not sure what you downloaded? Flip a card to learn more about it!</p>
+        <div className="grid-files">
+          {FILE_TYPES.map((f) => (
+            <FileCard key={f.ext} f={f} />
+          ))}
+        </div>
+      </section>
+
+      <div className="btn-row">
+        <PageLink to="before" go={go} className="btn btn-primary">
+          <span>Next: Before you download</span>
+        </PageLink>
+        <PageLink to="fix" go={go} className="btn btn-secondary">
+          <span>Something broke?</span>
+        </PageLink>
+      </div>
+    </main>
   )
 }
 
 /* ---------- before you download ---------- */
 
-function Checklist() {
+function useSavedChecks() {
   const [checked, setChecked] = useState(() => {
     try {
       const saved = JSON.parse(localStorage.getItem(STORAGE_KEY) || '[]')
@@ -325,7 +465,6 @@ function Checklist() {
       return CHECKLIST.map(() => false)
     }
   })
-
   useEffect(() => {
     try {
       localStorage.setItem(STORAGE_KEY, JSON.stringify(checked))
@@ -333,236 +472,152 @@ function Checklist() {
       /* storage can be blocked, the page still works */
     }
   }, [checked])
-
-  const done = checked.filter(Boolean).length
-  const total = CHECKLIST.length
-  const faces = ['(・_・)', '(・ω・)', '(◕‿◕)', '(๑>◡<๑)', '(ﾉ◕ヮ◕)ﾉ✧']
-  const notes = [
-    'Start with where the file comes from.',
-    'Nice start. Keep going.',
-    'You are checking like a pro.',
-    'Almost there.',
-    'All stitched up. Happy downloading!',
-  ]
-  const step = done === 0 ? 0 : done === total ? 4 : Math.min(3, Math.ceil((done / total) * 3))
-
-  return (
-    <div className="panel card-panel">
-      <div className="meter-top">
-        <span className="kaoface mono" aria-hidden="true">{faces[step]}</span>
-        <span className="meter-copy">
-          <strong className="mono">{done} of {total} checked</strong>
-          <span className="muted">{notes[step]}</span>
-        </span>
-        <button type="button" className="btn btn-secondary tiny-btn" onClick={() => setChecked(CHECKLIST.map(() => false))}>
-          Start over
-        </button>
-      </div>
-
-      <div
-        className="meter big"
-        role="progressbar"
-        aria-label="Checklist progress"
-        aria-valuemin={0}
-        aria-valuemax={total}
-        aria-valuenow={done}
-      >
-        <span style={{ width: `${(done / total) * 100}%` }} />
-      </div>
-
-      <ul className="checks">
-        {CHECKLIST.map((item, i) => (
-          <li key={item.id}>
-            <label className={checked[i] ? 'done' : ''}>
-              <input
-                type="checkbox"
-                checked={checked[i]}
-                onChange={() => setChecked((p) => p.map((v, j) => (j === i ? !v : v)))}
-              />
-              <span className="check-body">
-                <span className="check-top">
-                  <strong>{item.label}</strong>
-                  <Csf k={item.csf} />
-                </span>
-                <span className="why">{item.why}</span>
-                <span className="pull small">{item.quote}</span>
-                <Cite source={item.source} />
-              </span>
-            </label>
-          </li>
-        ))}
-      </ul>
-    </div>
-  )
+  return [checked, setChecked]
 }
 
-function Before() {
+function Before({ go }) {
+  const [checked, setChecked] = useSavedChecks()
+  const done = checked.filter(Boolean).length
+  const total = CHECKLIST.length
+
   return (
-    <>
-      <section className="page-head">
-        <p className="step mono">step 1</p>
-        <h1 className="mono">
-          Before you download <span className="kao h-kao" aria-hidden="true">(・ω・)ノ</span>
-        </h1>
-        <p className="lede">
-          Two things stop most of what goes wrong: knowing what a normal file looks like, and running
-          the same six checks every time.
-        </p>
-      </section>
+    <main className="main page">
+      <PageHead step={2} title="Before you download" kao="(・ω・)ノ">
+        Run through this checklist before every download. Not sure which file types are normal? See the{' '}
+        <a
+          className="text-link"
+          href="#basics"
+          onClick={(e) => {
+            e.preventDefault()
+            go('basics', 'files')
+          }}
+        >
+          file-type cheat sheet
+        </a>
+        .
+      </PageHead>
 
-      <section className="panel meadow" aria-labelledby="cheat">
-        <h2 id="cheat" className="mono">File-type cheat sheet</h2>
-        <p className="muted">
-          Flip a card for the technical side: what the format actually is, and what it can and cannot do.
-        </p>
-        <div className="grid-flip">
-          {FILE_TYPES.map((f) => (
-            <FlipCard
-              key={f.ext}
-              tone={f.tone}
-              kao={f.kao}
-              heading={f.ext}
-              verdict={f.verdict}
-              front={f.front}
-              csf={f.csf}
-              backTitle={f.backTitle}
-              back={f.back}
-              quote={f.quote}
-              source={f.source}
-            />
-          ))}
+      <section className="panel meadow wig-host stack-18" aria-labelledby="check">
+        <Sprig size={40} style={{ position: 'absolute', right: 28, top: -18, transform: 'rotate(18deg)' }} />
+        <div className="split center">
+          <div className="stack-6">
+            <H2 id="check">
+              <span>Pre-download checklist</span>
+              <Kao>✓ ˖⁺</Kao>
+            </H2>
+            <p className="count">
+              <span>
+                {done} of {total} complete
+              </span>
+              {done === total ? <span>(ﾉ◕ヮ◕)ﾉ*:・ﾟ✧</span> : null}
+            </p>
+          </div>
+          <button type="button" className="btn btn-secondary reset-btn" onClick={() => setChecked(CHECKLIST.map(() => false))}>
+            Reset
+          </button>
         </div>
-        <p className="muted small">
-          Script mods load from Mods or one folder down, no deeper. Plain .package files can sit further
-          in. Windows hides file extensions by default, so turn them on before you trust any of this.
-        </p>
-      </section>
-
-      <section aria-labelledby="check">
-        <h2 id="check" className="mono section-title">
-          The six checks <span className="kao" aria-hidden="true">(๑•̀ㅂ•́)و✧</span>
-        </h2>
-        <Checklist />
-      </section>
-
-      <section aria-labelledby="habits">
-        <h2 id="habits" className="mono section-title">
-          Safety practices <span className="kao" aria-hidden="true">( ˘▽˘)っ</span>
-        </h2>
-        <div className="grid-2">
-          {PRACTICES.map((group) => (
-            <div className="stitch practice" key={group.heading}>
-              <div className="practice-head">
-                <h3>{group.heading}</h3>
-                <Csf k={group.csf} />
-              </div>
-              <ul>
-                {group.items.map((line) => (
-                  <li key={line.slice(0, 28)}>{line}</li>
-                ))}
-              </ul>
-            </div>
+        <div className="progress" role="progressbar" aria-label="Checklist progress" aria-valuemin={0} aria-valuemax={total} aria-valuenow={done}>
+          <div style={{ width: Math.round((done / total) * 100) + '%' }} />
+        </div>
+        <div className="stack-10">
+          {CHECKLIST.map((t, i) => (
+            <label key={t.text} className={'row' + (checked[i] ? ' row-done' : '')}>
+              <input type="checkbox" checked={checked[i]} onChange={() => setChecked((p) => p.map((v, j) => (j === i ? !v : v)))} />
+              <span className="row-text">{t.text}</span>
+              <CsfTag csf={t.csf} small />
+            </label>
           ))}
         </div>
       </section>
-    </>
+
+      <section className="stack-16" aria-labelledby="sources">
+        <div className="stack-6">
+          <H2 id="sources">
+            <span>Where Simmers download</span>
+            <Kao>(￣ω￣;)</Kao>
+          </H2>
+          <p className="muted narrow">
+            Problem rate = share of posts mentioning each source that described a problem, from our coded Reddit sample.
+          </p>
+        </div>
+        <div className="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th scope="col">Source type</th>
+                <th scope="col">What Simmers said</th>
+                <th scope="col">Problem rate</th>
+                <th scope="col">Tip</th>
+              </tr>
+            </thead>
+            <tbody>
+              {SOURCES.map((s) => (
+                <tr key={s.name}>
+                  <td className="bold">{s.name}</td>
+                  <td>{s.said}</td>
+                  <td className="rate">{s.rate ?? 'TBD'}</td>
+                  <td>{s.tip}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+      </section>
+    </main>
   )
 }
 
 /* ---------- troubleshooting ---------- */
 
 function Fix({ go }) {
-  const [path, setPath] = useState('suspicious')
+  const [path, setPath] = useState('bad')
   const current = PATHS[path]
 
   return (
-    <>
-      <section className="page-head">
-        <p className="step mono">step 2</p>
-        <h1 className="mono">
-          Troubleshooting <span className="kao h-kao" aria-hidden="true">(˘･_･˘)</span>
-        </h1>
-        <p className="lede">Pick the path that matches what happened.</p>
-      </section>
+    <main className="main page gap-36">
+      <PageHead step={3} title="Troubleshooting" kao="(˘･_･˘)">
+        Pick the path that matches what happened.
+      </PageHead>
 
-      <div className="path-row" role="tablist" aria-label="What went wrong">
-        {Object.values(PATHS).map((p) => (
-          <button
-            key={p.id}
-            type="button"
-            role="tab"
-            id={`tab-${p.id}`}
-            aria-selected={path === p.id}
-            aria-controls="path-panel"
-            className={`path-card stitch ${path === p.id ? 'on' : ''}`}
-            onClick={() => setPath(p.id)}
-          >
-            <span className="kao big" aria-hidden="true">{p.kao}</span>
-            <strong>{p.label}</strong>
-            <span className="muted small">{p.blurb}</span>
+      <div className="path-row" role="group" aria-label="What happened?">
+        {Object.entries(PATHS).map(([id, p]) => (
+          <button key={id} type="button" className="btn path-card" aria-pressed={path === id} onClick={() => setPath(id)}>
+            <Kao size={26} className="kao-strong">{p.kao}</Kao>
+            <span className="stack-4">
+              <span className="mono path-title">{p.label}</span>
+              <span className="path-blurb">{p.blurb}</span>
+            </span>
           </button>
         ))}
       </div>
 
-      <p className="muted hint">
-        Most of what goes wrong is a broken mod, not malware. If both are true, do the suspicious file
-        steps first, because passwords come before savegames.
-      </p>
-
-      <section
-        className="panel card-panel"
-        id="path-panel"
-        role="tabpanel"
-        aria-labelledby={`tab-${current.id}`}
-      >
-        <h2 className="mono">{current.label}: do these in order</h2>
-        <ol className="steps">
+      <section className="panel meadow wig-host stack-18 fix-panel" aria-label={current.short + ' steps'}>
+        <Sprig size={40} style={{ position: 'absolute', left: 22, top: -18, transform: 'rotate(-18deg)' }} />
+        <h2 className="mono path-h2">
+          <span>{current.short}: do these in order</span>
+          <Plumbob size={22} />
+        </h2>
+        <ol className="fix-steps" key={path}>
           {current.steps.map((st, i) => (
-            <li key={st.text.slice(0, 24)}>
-              <span className="num mono">{i + 1}</span>
-              <span className="step-body">
-                <span>{st.text}</span>
-                <Csf k={st.csf} />
-              </span>
+            <li className="step" key={st.text} style={{ animationDelay: (i * 0.08).toFixed(2) + 's' }}>
+              <span className="num-square mono">{i + 1}</span>
+              <span className="step-text">{st.text}</span>
+              <CsfTag csf={st.csf} small />
             </li>
           ))}
         </ol>
       </section>
 
-      <section aria-labelledby="threats">
-        <h2 id="threats" className="mono section-title">
-          How these attacks actually work <span className="kao" aria-hidden="true">(・・？)</span>
-        </h2>
-        <p className="muted hint">
-          Flip a card for the security mechanism behind each one, for anyone who wants the why and not
-          just the what.
-        </p>
-        <div className="grid-flip">
-          {THREATS.map((t) => (
-            <FlipCard
-              key={t.title}
-              tone="caution"
-              kao={t.kao}
-              heading={t.title}
-              front={t.front}
-              csf={t.csf}
-              backTitle={t.backTitle}
-              back={t.back}
-              source={t.source}
-            />
-          ))}
-        </div>
-      </section>
-
-      <section className="panel meadow stuck">
-        <span className="kao big" aria-hidden="true">(っ˘ω˘ς )</span>
-        <p>Still stuck? The community can look at your exact error.</p>
-        <button type="button" className="btn btn-primary" onClick={() => go('resources')}>
+      <div className="stuck">
+        <span className="stuck-text">
+          <span>Still stuck? The community can look at your exact error.</span>
+          <Kao size={17}>(っ˘ω˘ς )</Kao>
+        </span>
+        <PageLink to="resources" go={go} className="btn btn-primary">
           <span>Find help and tools</span>
-          <span className="spark" aria-hidden="true">✧</span>
-        </button>
-      </section>
-    </>
+        </PageLink>
+      </div>
+    </main>
   )
 }
 
@@ -570,72 +625,69 @@ function Fix({ go }) {
 
 function Resources() {
   return (
-    <>
-      <section className="page-head">
-        <p className="step mono">step 3</p>
-        <h1 className="mono">
-          Resources &amp; creators <span className="kao h-kao" aria-hidden="true">(っ˘▽˘)っ</span>
-        </h1>
-        <p className="lede">Take a look at the amazing resources in the Sims community.</p>
-      </section>
+    <main className="main page">
+      <PageHead step={4} title="Resources & creators" kao="(っ˘▽˘)っ">
+        Take a look at the amazing resources in the Sims community!
+      </PageHead>
 
-      <section aria-labelledby="trusted">
-        <h2 id="trusted" className="mono section-title">Trusted community resources</h2>
-        <div className="grid-3">
+      <section className="stack-20" aria-labelledby="tools">
+        <H2 id="tools">
+          <span>Trusted community resources</span>
+          <Plumbob size={24} />
+        </H2>
+        <div className="grid-res">
           {RESOURCES.map((r) => (
-            <article className="stitch resource" key={r.name}>
-              <span className="kao" aria-hidden="true">{r.kao}</span>
+            <div className="wig card res" key={r.name}>
+              <Plumbob size={24} className="pin pin-24" />
+              <Kao size={18}>{r.kao}</Kao>
               <h3>{r.name}</h3>
               <p>{r.body}</p>
-              <div className="face-foot">
-                <Csf k={r.csf} />
-                <a href={r.href} target="_blank" rel="noreferrer">{r.label}</a>
-              </div>
-            </article>
+              {r.href ? (
+                <a className="text-link visit" href={r.href} target="_blank" rel="noopener noreferrer" aria-label={'Open ' + r.name + ' (opens in a new tab)'}>
+                  Visit site <span aria-hidden="true">↗</span>
+                </a>
+              ) : (
+                <span className="no-link">No link</span>
+              )}
+            </div>
           ))}
         </div>
       </section>
 
-      <section className="panel meadow" aria-labelledby="creators">
-        <div className="practice-head">
-          <h2 id="creators" className="mono">
-            For creators <span className="kao" aria-hidden="true">✎ᝰ.</span>
-          </h2>
-          <Csf k="protect" />
+      <section className="panel meadow wig-host creators" aria-labelledby="creators">
+        <Sprig size={40} style={{ position: 'absolute', left: 22, top: -18, transform: 'rotate(-20deg)' }} />
+        <div className="creators-intro stack-10">
+          <CsfTag csf="Protect" />
+          <H2 id="creators">
+            <span>For creators</span>
+            <Kao>✎ᐝ.</Kao>
+          </H2>
+          <p>Small habits to help players trust your downloads and keep your accounts safe.</p>
         </div>
-        <p className="muted">
-          Small habits that help players trust your downloads and keep your accounts safe.
-        </p>
         <ul className="creator-list">
           {FOR_CREATORS.map((line) => (
-            <li key={line.slice(0, 24)}>{line}</li>
+            <li key={line}>
+              <Plumbob size={20} />
+              <span>{line}</span>
+            </li>
           ))}
         </ul>
       </section>
 
-      <section className="panel card-panel kind">
-        <span className="kao big" aria-hidden="true">(っ˘ω˘ς )</span>
-        <h2 className="mono">Be kind to creators</h2>
-        <p>
-          Most mod creators are volunteers. When something breaks, report it politely. Empathy keeps
-          our community safe and thriving.
-        </p>
+      <section className="kind" aria-labelledby="kind">
+        <Kao size={28} className="kao-strong">(っ˘ω˘ς )</Kao>
+        <div className="stack-6 kind-body">
+          <H2 id="kind" size={24}>
+            <span>Be kind to creators</span>
+            <Plumbob size={22} />
+          </H2>
+          <p>
+            Most mod creators are volunteers. When something breaks, please report it politely; empathy keeps the Sims
+            community safe and thriving!
+          </p>
+        </div>
       </section>
-
-      <section className="panel card-panel" aria-labelledby="method">
-        <h2 id="method" className="mono">How we built this</h2>
-        <p className="muted">
-          We hand-collected Reddit posts about Sims 4 mods and CC, coded each one for what went wrong
-          and which download source it named, and then coded the comments for the safety practices
-          players recommend. Every claim on this site links back to a post in that sheet.
-        </p>
-        <p className="muted small">
-          Limits worth stating: people post when something goes wrong, so our counts show what gets
-          reported and not how often problems really happen. A few tips here are our own
-          recommendations drawn from the pattern, and those are labelled where they appear.
-        </p>
-      </section>
-    </>
+    </main>
   )
 }
 
@@ -655,21 +707,24 @@ export default function App() {
     return () => window.removeEventListener('hashchange', onHash)
   }, [])
 
-  function go(id) {
+  function go(id, anchor) {
     window.location.hash = id
     setPage(id)
-    window.scrollTo({ top: 0, behavior: 'auto' })
+    if (anchor) {
+      requestAnimationFrame(() => document.getElementById(anchor)?.scrollIntoView({ behavior: 'auto' }))
+    } else {
+      window.scrollTo({ top: 0, behavior: 'auto' })
+    }
   }
 
   return (
     <div className="app">
       <Nav page={page} go={go} />
-      <main className="main">
-        {page === 'home' && <Home go={go} />}
-        {page === 'before' && <Before />}
-        {page === 'fix' && <Fix go={go} />}
-        {page === 'resources' && <Resources />}
-      </main>
+      {page === 'home' && <Home go={go} />}
+      {page === 'basics' && <Basics go={go} />}
+      {page === 'before' && <Before go={go} />}
+      {page === 'fix' && <Fix go={go} />}
+      {page === 'resources' && <Resources />}
       <Foot />
     </div>
   )
