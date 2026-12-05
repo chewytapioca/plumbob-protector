@@ -179,91 +179,78 @@ export const PATHS = {
   bad: {
     kao: '(;ŏ﹏ŏ)',
     label: 'I downloaded something bad',
-    blurb: 'A suspicious file, a weird installer, an antivirus alert',
+    blurb: 'A suspicious file, weird installer, or antivirus alert',
     short: 'Something bad',
+    heading: 'Don’t panic! Do these in order',
     steps: [
       {
-        title: 'Stop, and don’t open it again',
+        title: 'Stop and avoid opening it',
         csf: 'Respond',
-        front: 'Downloading alone usually isn’t the infection; running it is. Close the game, and don’t launch it to “test” whether the mod is bad.',
+        front: 'Downloading itself may not be harmful, but running it is. Close your game and do not launch it to test if the mod is bad.',
         back: [
           {
-            q: 'If you’re worried about something you’ve downloaded but haven’t put into the game/run the game with yet, you’re still safe! Just delete it.',
-            src: 'r/sims4cc, “does anyone have a list of the cc creators that were hacked??”, 4/23/2025',
-            url: SRC_URL.hacked,
+            p: 'If you’re concerned about a file that you downloaded, but you haven’t run your game with it yet, you can still safely delete it.',
+            src: 'Via r/sims4cc',
+            url: 'https://www.reddit.com/r/sims4cc/comments/1k5mnmj/does_anyone_have_a_list_of_the_cc_creators_that/',
           },
         ],
       },
       {
         title: 'Delete it and scan',
         csf: 'Detect',
-        front: 'Delete the file, then scan both the file itself and your whole computer.',
+        front: 'Delete the file before scanning the file itself and your whole computer.',
         back: [
           {
-            p: 'The community gives the same two instructions every time:',
-            q: 'DELETE IT immediately, and RUN A VIRUS SCAN on your computer.',
-            src: 'r/sims4cc, “Warning: Malicious mod on curseforge”, 2/7/2024; repeated in “Another mod warning”, 2/8/2024',
-          },
-          {
-            p: 'People use VirusTotal to check a single file, and Windows Security or Malwarebytes for the computer.',
-            src: 'r/sims4cc, “What does cab mean for cc in virus scan?”, 9/1/2026; r/sims4cc, “What virus protection do you use to download your mods and cc?”, 8/31/2024',
-          },
-          {
-            p: 'A clean scan lowers the odds, but it doesn’t clear the file. One commenter got an all-clear and still said:',
-            q: 'i don’t trust it',
-            src: 'r/sims4cc, “CC confusion on why theres configs”, 7/29/2026',
-            url: SRC_URL.configs,
+            p: 'Immediately delete the file and run a virus scan on your device using free trusted tools, such as Windows Security.',
+            src: 'Via r/sims4cc',
+            url: 'https://www.reddit.com/r/sims4cc/comments/1aks58u/warning_malicious_mod_on_curseforge/',
           },
         ],
       },
       {
-        title: 'Change your passwords from a device you trust',
+        title: 'Change your passwords on a trusted device',
         csf: 'Respond',
-        front: 'People skip this step, but it matters most. If you change a password on an infected computer, the malware can steal the new one too.',
+        front: 'People often skip this step; if you change a password on an infected device, the malware can steal the new one too.',
         back: [
           {
-            q: 'DELETE THEM, RUN A VIRUS SCAN, and CHANGE YOUR PASSWORDS ... you may need to wipe your OS and change your passwords from a different, uninfected device.',
-            src: 'r/Sims4, “Warning that ModTheSims has multiple compromised accounts”, 3/1/2026',
-            url: SRC_URL.mtsCompromised,
-          },
-          {
-            p: 'Why this isn’t an overreaction: a reverse-engineering comment with 383 upvotes found that the Akira stealer took browser logins, cookies, saved cards, Steam and Telegram account info, crypto addresses copied to the clipboard, and screenshots, then set itself to run when Windows starts. The advice was to turn the computer off and reinstall Windows.',
-            src: 'r/thesims, “PLEASE DO NOT DOWNLOAD MODS OR CC FROM CURSEFORGE, TSR, OR MODTHESIMS FOR THE TIME BEING”, 2/8/2024',
-            url: SRC_URL.pleaseDont,
+            p: 'Change your passwords from a different uninfected device. Malware from the Sims 4 mod attacks in 2024 stole browser logins, cookies, saved cards, and Steam and Telegram accounts.',
+            src: 'Via F-Secure',
+            url: 'https://www.f-secure.com/en/articles/malicious-mods-the-sims-4-infostealer-threatens-gamers-security',
           },
         ],
       },
       {
         title: 'Report it',
         csf: 'Respond',
-        front: 'Reporting gets bad downloads taken down sooner for everyone else. Tell the creator, then post where the community shares alerts.',
+        front: 'Reporting helps malicious downloads get taken down sooner for everyone. Alert the original creator, then share alerts with the community.',
         back: [
           {
-            p: 'ModGuard reports for you. It:',
-            q: 'shares the mod name with our team so compromised modder accounts can be notified as soon as possible ... minimizing the time compromised downloads remain available.',
-            src: 'r/sims4cc, “Modding Safely / Malware / Modguard”, 11/12/2024',
-            url: SRC_URL.moddingSafely,
-          },
-          {
-            p: 'Tell the creator. Bad uploads usually came from hacked accounts, not from creators going bad.',
-          },
-          {
-            p: 'Post an alert in the Sims After Dark Discord or on Scarlet’s Realm.',
-            src: 'r/sims4cc, 1/27/2025; r/ModTheSims4, “Mods in the sims”, 4/12/2026',
+            p: (
+              <>
+                <a className="text-link" href="#resources">ModGuard</a>, a tool that helps protect you from compromised
+                files, can send reports for you, decreasing the time that compromised downloads are available. You can
+                also post an alert in the Sims After Dark Discord or on Scarlet’s Realm.
+              </>
+            ),
+            src: 'Via ModGuard',
+            url: 'https://www.patreon.com/TwistedMexi/posts/modguard-mod-v1-98126153',
           },
         ],
       },
       {
         title: 'Rebuild carefully',
         csf: 'Recover',
-        front: 'You may have to rebuild your Mods folder from scratch. With a list of what you installed, that takes an afternoon instead of a month.',
+        front: 'You may have to rebuild your Mods folder from scratch. Having a list of what you installed makes this process much easier.',
         back: [
           {
-            p: 'People often rebuild their Mods folder from scratch after a scare.',
-            src: 'r/sims4cc, “having to rebuild mod foldier after virus/malware”, 7/1/2026',
+            p: (
+              <>
+                Put each file back through the <a className="text-link" href="#before">pre-download checklist</a> as you
+                go. Starting now, keep a list of what you install, where it came from, and who created it for easier
+                troubleshooting in the future.
+              </>
+            ),
           },
-          { p: 'Put each file back through the pre-download checklist as you go.' },
-          { p: 'From now on, keep a list of what you install and where it came from.' },
         ],
       },
     ],
@@ -273,6 +260,7 @@ export const PATHS = {
     label: 'My game is broken',
     blurb: 'Crashes, errors, or a save that won’t load',
     short: 'Broken game',
+    heading: 'Broken game: do these in order',
     steps: [
       {
         title: 'Rule out the easy ones',

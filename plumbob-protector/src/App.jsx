@@ -655,10 +655,10 @@ function Fix({ go }) {
       <section className="panel meadow wig-host stack-18 fix-panel" aria-label={current.short + ' steps'}>
         <Sprig size={40} style={{ position: 'absolute', left: 22, top: -18, transform: 'rotate(-18deg)' }} />
         <h2 className="mono path-h2">
-          <span>{current.short}: do these in order</span>
+          <span>{current.heading}</span>
           <Plumbob size={22} />
         </h2>
-        <p className="fix-hint">Flip a card to see the details and sources.</p>
+        <p className="fix-hint">Flip a card to see the details.</p>
         <ol className="fix-steps" key={path}>
           {current.steps.map((st, i) => (
             <li className="step-li" key={st.title} style={{ animationDelay: (i * 0.08).toFixed(2) + 's' }}>
