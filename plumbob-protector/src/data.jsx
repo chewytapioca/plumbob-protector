@@ -163,16 +163,6 @@ export const SOURCES = [
 
 /* ---------- troubleshooting ---------- */
 
-// Source links we have for posts in the coding sheet.
-const SRC_URL = {
-  hacked: 'https://www.reddit.com/r/sims4cc/comments/1k5mnmj/',
-  mtsCompromised: 'https://www.reddit.com/r/Sims4/comments/1ri85o4/warning_that_modthesims_has_multiple_compromised/',
-  pleaseDont: 'https://www.reddit.com/r/thesims/comments/1am4gpv/',
-  moddingSafely: 'https://www.reddit.com/r/sims4cc/comments/1gpwmdv/',
-  configs: 'https://www.reddit.com/r/sims4cc/comments/1v9q6re/',
-  offline: 'https://www.reddit.com/r/sims4cc/comments/1xick7u/',
-}
-
 // Each step is a flip card. Front: title + summary. Back: details, each with an
 // optional quote (q) and source (src, url).
 export const PATHS = {
@@ -246,10 +236,12 @@ export const PATHS = {
             p: (
               <>
                 Put each file back through the <a className="text-link" href="#before">pre-download checklist</a> as you
-                go. Starting now, keep a list of what you install, where it came from, and who created it for easier
-                troubleshooting in the future.
+                go.
               </>
             ),
+          },
+          {
+            p: 'Starting now, keep a list of what you install, where it came from, and who created it for easier troubleshooting in the future.',
           },
         ],
       },
@@ -258,131 +250,103 @@ export const PATHS = {
   broken: {
     kao: '(×_×)',
     label: 'My game is broken',
-    blurb: 'Crashes, errors, or a save that won’t load',
+    blurb: 'Crashes, errors, or a save that doesn’t load',
     short: 'Broken game',
-    heading: 'Broken game: do these in order',
+    heading: 'Don’t panic! Do these in order',
     steps: [
       {
-        title: 'Rule out the easy ones',
+        title: 'Easy steps first',
         csf: 'Identify',
-        front: 'Clear the cache, repair the game in the EA app, and check that mods are still turned on. If the game just updated, skip to step 5.',
+        front: 'Clear the cache, repair the game in the EA app, and check that mods are still turned on. If you just updated your game, skip to step 5.',
         back: [
           {
-            p: 'These come first because they’re quick. One poster had already tried',
-            q: 'waiting, repairing sims, clearing cache, Alt f4',
-            src: 'r/ModTheSims4, “My sims is broken and i CANNOT figure out the cause”, 8/29/2026',
+            p: 'Rule out the easy culprits first! If the game just updated, go to step 5 before you troubleshoot anything else.',
           },
-          { p: 'If the game just updated, go to step 5 before you troubleshoot anything else.' },
         ],
       },
       {
-        title: 'Pull script mods first',
+        title: 'Test without script mods',
         csf: 'Detect',
-        front: 'Script mods break more often than .package files, and they’re the first to break after a game update.',
+        front: 'Because script mods are the first to break after a game update, take the files out of the Mods folder and run the game without them.',
         back: [
           {
-            q: 'it seems their color slider mod is breaking my game by making the event pop-up window unable to close.',
-            src: 'r/ModTheSims4, “Color Sliders mod breaking game”, 5/14/2026',
-          },
-          {
-            p: 'Check where they are, too. A script mod more than one folder deep won’t load, and people mistake that for a broken mod.',
-            src: 'r/ModTheSims4, “Best method to manage and organise mods?”, 10/30/2026',
+            p: 'Script mods are a common cause of problems, but check where they are stored first. A script mod more than one folder deep in your Mods folder won’t load, which can look like a broken mod. Don’t mistake a misplaced script mod for a broken one!',
+            src: 'Via EA Forums',
+            url: 'https://forums.ea.com/discussions/the-sims-4-mods-and-custom-content-en/re-mccc-isnt-working/9169341',
           },
         ],
       },
       {
         title: 'The 50/50 method',
         csf: 'Detect',
-        front: 'Take half your Mods folder out and start the game. Split whichever half still has the problem, and repeat until one file is left.',
+        front: 'Take half of your files out of your Mods folder and start the game. Split whichever half still has the problem and repeat until only one file is left.',
         back: [
           {
-            p: 'It’s the most common advice, and people try it on their own:',
-            q: 'the method of taking out half my mods and seeing what the issue is.',
-            src: 'r/ModTheSims4, “How do I fix this issue?”, 10/20/2026',
-          },
-          {
-            p: 'It’s slow, and an organized folder makes it much easier:',
-            q: 'Then, you have to do the dreaded 50/50 method, which is efficient but obviously, it takes a lot of time. That’s why it’s pertinent to have an organized folder, either by creator names and/or category.',
-            src: 'Survey response, r/Sims4, 11/16/2026',
-          },
-          {
-            p: 'With new downloads, add them in small batches instead of all at once, like eyebrows first, then hair.',
-            src: 'r/ModTheSims4, “Sims 4 CC suddenly showing ‘corrupted file’ after update”, 4/19/2026',
+            p: 'One of the most common and efficient tactics for troubleshooting. Although it takes time, having an organized folder by creator or category makes it much easier. Add new downloads in small batches rather than all at once.',
+            src: 'Via r/Sims4',
+            url: 'https://www.reddit.com/r/Sims4/comments/1xxz8fp/help_us_build_a_safemodding_guide_for_sims/',
           },
         ],
       },
       {
         title: 'Read the Last Exception',
         csf: 'Detect',
-        front: 'A Last Exception (LE) is an error log the game writes when a mod fails, and it often names the mod. When it works, it’s faster than 50/50.',
+        front: 'A Last Exception (LE) is an error log the game writes when a mod fails, often naming the mod. When it works, it’s faster than the 50/50 method.',
         back: [
           {
-            p: 'Better Exceptions by TwistedMexi reads LEs for you. Sims 4 Studio lets you look inside a package.',
-            src: 'r/sims4cc, “Find broken mods”, 11/10/2024; r/ModTheSims4, 9/11/2026',
-          },
-          {
-            p: 'It doesn’t always work. One poster had Better Exceptions and still couldn’t find the problem among 8,000 files.',
-            src: 'r/sims4cc, “Find broken mods”, 11/10/2024',
-          },
-          {
-            q: 'Most annoying is dealing with last exception errors, trying to identify what CC is broken.',
-            src: 'Survey response, r/ModTheSims4, 11/19/2026',
+            p: 'Because LEs can be hard to read, Better Exceptions by TwistedMexi reads them for you and can often tell you which file caused the error.',
+            src: 'Via Better Exceptions',
+            url: 'https://www.curseforge.com/sims4/mods/better-exceptions',
           },
         ],
       },
       {
-        title: 'After an update, wait',
+        title: 'Wait after an update',
         csf: 'Recover',
-        front: 'Many problems fix themselves once creators update their mods, so waiting really does fix things. Check the broken-mod lists instead of guessing.',
+        front: 'Many problems fix themselves once creators update their mods, so waiting can fix the issue. Check broken-mod lists before playing.',
         back: [
           {
-            q: 'I usually wait a month or so before updating.',
-            src: 'r/ModTheSims4, “Is that malware stuff still going on?”, 4/13/2026',
-          },
-          {
-            p: 'Waiting, or playing offline, after an update is common advice, including in the beginners’ guide post.',
-            src: 'r/sims4cc, “Modding the Sims: A Guide for Beginners!”, 2/16/2026',
-          },
-          {
-            p: 'Check the EA forums broken and updated mods thread and Scarlet’s Realm. A mod marked “Cleared” is only not crashing.',
-            src: 'r/ModTheSims4, 10/30/2026; r/ModTheSims4, “Mods in the sims”, 4/12/2026',
-          },
-          {
-            p: 'Check whether the creator still updates the mod. A mod can keep “working” long after its creator stopped updating it.',
-            src: 'r/sims4cc, “is sacrificial mods safe?”, 1/31/2024',
+            p: (
+              <>
+                Waiting or playing offline after an update can help. Check the{' '}
+                <a
+                  className="text-link"
+                  href="https://forums.ea.com/category/the-sims-4-en/discussions/the-sims-4-mods-and-custom-content-en"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  EA forums<span className="sr-only"> (opens in a new tab)</span>
+                </a>{' '}
+                broken and updated mods thread and <a className="text-link" href="#resources">Scarlet’s Realm</a>.
+              </>
+            ),
           },
         ],
       },
       {
         title: 'If a save is damaged',
         csf: 'Recover',
-        front: 'Restore it from a backup. That’s the only real fix for a lost save.',
+        front: 'Restore your save from a backup.',
         back: [
           {
-            p: 'A game update plus outdated mods can ruin a save completely.',
-            src: 'r/sims4cc, “Playing without internet access?”, 10/29/2026',
-            url: SRC_URL.offline,
-          },
-          {
-            p: 'Some saves won’t load without a certain piece of CC, so removing the broken file costs you the save too.',
-            src: 'r/ModTheSims4, “Once I download certain cc my game won’t load without it”, 7/8/2026',
+            p: 'A game update combined with outdated mods can ruin a save, so play with caution. Make sure to back up your saves before every game update so you don’t lose your progress.',
           },
         ],
       },
     ],
     callout: {
       title: 'No LE doesn’t mean a mod is fine',
-      q: 'Here is the thing: her mods aren’t throwing Last Exception (LE) errors, which is why most people think they are perfectly fine ... Under the hood, they are completely outdated, yet they get a green light on status lists just because they don’t crash the game.',
-      src: 'r/ModTheSims4, 9/11/2026',
-      p: 'A mod can be broken without an LE or a crash. New interactions or options can quietly fail to show up.',
+      p: 'Some mods don’t throw Last Exception (LE) errors, which makes it appear to be fine. However, they may be outdated under the hood, but still get approved status lists because they don’t crash the game. After a patch, check the creator’s page for updates rather than relying on a lack of errors.',
+      src: 'Via r/ModTheSims4',
+      url: 'https://www.reddit.com/r/ModTheSims4/comments/1wdq0fk/i_started_checking_my_mods_in_sims_4_studio_and/',
     },
   },
 }
 
 export const DONTS = [
-  'Don’t reinstall the whole game first. People who did still had the problem, because a reinstall doesn’t touch the Mods folder.',
-  'Don’t delete your whole Mods folder in a panic unless you downloaded something bad. If your game is only broken, you’d lose what you need to find the problem.',
-  'Don’t assume a crash means a virus. Technical problems are much more common.',
+  'Do not reinstall the whole game first. The problem can still persist because a reinstall doesn’t affect the Mods folder.',
+  'Do not delete your whole Mods folder in a panic unless you downloaded a malicious file. If your game is only broken, you would lose what you need to find the problem.',
+  'Do not assume a crash means a virus, since technical problems are more common.',
 ]
 
 /* ---------- resources ---------- */

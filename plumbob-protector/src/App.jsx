@@ -672,8 +672,8 @@ function Fix({ go }) {
               <Kao size={16}>(°ロ°) !</Kao>
               <span>{current.callout.title}</span>
             </h3>
-            <SourceNote b={current.callout} />
             <p>{current.callout.p}</p>
+            <SourceNote b={current.callout} />
           </aside>
         )}
       </section>
@@ -692,7 +692,7 @@ function Fix({ go }) {
 
       <div className="stuck">
         <span className="stuck-text">
-          <span>Still stuck? The community can look at your exact error.</span>
+          <span>Still stuck? The community can take a look at your exact error.</span>
           <Kao size={17}>(っ˘ω˘ς )</Kao>
         </span>
         <PageLink to="resources" go={go} className="btn btn-primary">
