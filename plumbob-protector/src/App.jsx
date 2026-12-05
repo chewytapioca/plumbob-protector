@@ -325,7 +325,7 @@ function FileCard({ f }) {
           <p className="filecard-front">{f.front}</p>
           <button type="button" className="btn btn-secondary btn-sm" aria-expanded={on} tabIndex={on ? -1 : 0} onClick={() => setOn(true)}>
             <span aria-hidden="true">↻</span>
-            <span>Read the details</span>
+            <span>Learn more</span>
           </button>
         </div>
         <div className="face back" aria-hidden={!on}>
@@ -537,9 +537,6 @@ function Before({ go }) {
             <span>Where Simmers download</span>
             <Kao>(￣ω￣;)</Kao>
           </H2>
-          <p className="muted narrow">
-            Problem rate = share of posts mentioning each source that described a problem, from our coded Reddit sample.
-          </p>
         </div>
         <div className="table-wrap">
           <table>
@@ -547,7 +544,6 @@ function Before({ go }) {
               <tr>
                 <th scope="col">Source type</th>
                 <th scope="col">What Simmers said</th>
-                <th scope="col">Problem rate</th>
                 <th scope="col">Tip</th>
               </tr>
             </thead>
@@ -556,7 +552,6 @@ function Before({ go }) {
                 <tr key={s.name}>
                   <td className="bold">{s.name}</td>
                   <td>{s.said}</td>
-                  <td className="rate">{s.rate ?? 'TBD'}</td>
                   <td>{s.tip}</td>
                 </tr>
               ))}
@@ -604,7 +599,7 @@ function StepCard({ n, st }) {
           <p className="stepcard-front">{st.front}</p>
           <button type="button" className="btn btn-secondary btn-sm" aria-expanded={on} tabIndex={on ? -1 : 0} onClick={() => setOn(true)}>
             <span aria-hidden="true">↻</span>
-            <span>Details and sources</span>
+            <span>Learn more</span>
           </button>
         </div>
         <div className="face back" aria-hidden={!on}>

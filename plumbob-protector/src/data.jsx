@@ -152,13 +152,12 @@ export const CHECKLIST = [
   { text: 'Check the files: only .package and .ts4script are normal.', csf: 'Detect' },
 ]
 
-// rate: fill in from the coding sheet, e.g. '12%'. null shows "TBD".
 export const SOURCES = [
-  { name: 'Creator’s own page (Tumblr, Patreon)', said: 'Trusted when the creator has a long history', rate: null, tip: 'Get it from the original page, not a reupload' },
-  { name: 'CurseForge', said: 'Uploads are reviewed before posting', rate: null, tip: 'Still check the file types' },
-  { name: 'The Sims Resource', said: 'Well known, lots of ads', rate: null, tip: 'Use an ad-blocker and ignore fake buttons' },
-  { name: 'Mod The Sims', said: 'Great archive, less moderation now', rate: null, tip: 'Check the upload date and comments' },
-  { name: 'Reuploads and link shorteners', said: '"Don’t use sketchy websites like SimsDom or Linkvertise"', rate: null, tip: 'Skip these entirely' },
+  { name: 'Creator’s own page (Tumblr, Patreon)', said: 'Trusted when the creator has a long history', tip: 'Get it from the original page, not a reupload' },
+  { name: 'CurseForge', said: 'Uploads are reviewed before posting', tip: 'Still check the file types' },
+  { name: 'The Sims Resource', said: 'Well known, lots of ads', tip: 'Use an ad-blocker and ignore fake buttons' },
+  { name: 'Mod The Sims', said: 'Great archive, less moderation now', tip: 'Check the upload date and comments' },
+  { name: 'Reuploads and link shorteners', said: '"Don’t use sketchy websites like SimsDom or Linkvertise"', tip: 'Skip these entirely' },
 ]
 
 /* ---------- troubleshooting ---------- */
