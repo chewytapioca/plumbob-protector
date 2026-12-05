@@ -719,12 +719,10 @@ function Resources() {
               <Kao size={18}>{r.kao}</Kao>
               <h3>{r.name}</h3>
               <p>{r.body}</p>
-              {r.href ? (
+              {r.href && (
                 <a className="text-link visit" href={r.href} target="_blank" rel="noopener noreferrer" aria-label={'Open ' + r.name + ' (opens in a new tab)'}>
                   Visit site <span aria-hidden="true">↗</span>
                 </a>
-              ) : (
-                <span className="no-link">No link</span>
               )}
             </div>
           ))}

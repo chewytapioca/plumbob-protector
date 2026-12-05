@@ -218,7 +218,7 @@ export const PATHS = {
               <>
                 <a className="text-link" href="#resources">ModGuard</a>, a tool that helps protect you from compromised
                 files, can send reports for you, decreasing the time that compromised downloads are available. You can
-                also post an alert in the Sims After Dark Discord or on Scarlet’s Realm.
+                also post an alert in the Sims Discord servers or on Scarlet’s Realm.
               </>
             ),
             src: 'Via ModGuard',
@@ -256,10 +256,10 @@ export const PATHS = {
       {
         title: 'Easy steps first',
         csf: 'Identify',
-        front: 'Clear the cache, repair the game in the EA app, and check that mods are still turned on. If you just updated your game, skip to step 5.',
+        front: 'Rule out the easy culprits first! If the game just updated, go to step 5 before you troubleshoot anything else.',
         back: [
           {
-            p: 'Rule out the easy culprits first! If the game just updated, go to step 5 before you troubleshoot anything else.',
+            p: 'Clear the cache, repair the game in the EA app, and check that mods are still turned on. If you just updated your game, skip to step 5.',
           },
         ],
       },
@@ -290,7 +290,7 @@ export const PATHS = {
       {
         title: 'Read the Last Exception',
         csf: 'Detect',
-        front: 'A Last Exception (LE) is an error log the game writes when a mod fails, often naming the mod. When it works, it’s faster than the 50/50 method.',
+        front: 'A Last Exception (LE) is an error log the game writes when a mod fails, often naming the mod.',
         back: [
           {
             p: 'Because LEs can be hard to read, Better Exceptions by TwistedMexi reads them for you and can often tell you which file caused the error.',
@@ -302,12 +302,12 @@ export const PATHS = {
       {
         title: 'Wait after an update',
         csf: 'Recover',
-        front: 'Many problems fix themselves once creators update their mods, so waiting can fix the issue. Check broken-mod lists before playing.',
+        front: 'Many problems fix themselves once creators update their mods, so waiting can fix the issue.',
         back: [
           {
             p: (
               <>
-                Waiting or playing offline after an update can help. Check the{' '}
+                Waiting or playing offline after an update can help. Always check the{' '}
                 <a
                   className="text-link"
                   href="https://forums.ea.com/category/the-sims-4-en/discussions/the-sims-4-mods-and-custom-content-en"
@@ -316,7 +316,8 @@ export const PATHS = {
                 >
                   EA forums<span className="sr-only"> (opens in a new tab)</span>
                 </a>{' '}
-                broken and updated mods thread and <a className="text-link" href="#resources">Scarlet’s Realm</a>.
+                broken and updated mods thread, each mod’s creator page, and{' '}
+                <a className="text-link" href="#resources">Scarlet’s Realm</a> before playing.
               </>
             ),
           },
@@ -335,7 +336,7 @@ export const PATHS = {
     ],
     callout: {
       title: 'No LE doesn’t mean a mod is fine',
-      p: 'Some mods don’t throw Last Exception (LE) errors, which makes it appear to be fine. However, they may be outdated under the hood, but still get approved status lists because they don’t crash the game. After a patch, check the creator’s page for updates rather than relying on a lack of errors.',
+      p: 'Some mods don’t throw Last Exception (LE) errors, which makes it appear to be fine. However, they may be outdated under the hood while still being approved on status lists because they don’t crash the game. After an update, check the creator’s page for updates rather than relying on a lack of errors.',
       src: 'Via r/ModTheSims4',
       url: 'https://www.reddit.com/r/ModTheSims4/comments/1wdq0fk/i_started_checking_my_mods_in_sims_4_studio_and/',
     },
@@ -344,8 +345,8 @@ export const PATHS = {
 
 export const DONTS = [
   'Do not reinstall the whole game first. The problem can still persist because a reinstall doesn’t affect the Mods folder.',
-  'Do not delete your whole Mods folder in a panic unless you downloaded a malicious file. If your game is only broken, you would lose what you need to find the problem.',
-  'Do not assume a crash means a virus, since technical problems are more common.',
+  'Do not delete your whole Mods folder unless you downloaded a malicious file. If your game breaks, you need that folder to find which mod is causing the problem.',
+  'Do not assume a crash means a virus, since technical problems are often the culprit.',
 ]
 
 /* ---------- resources ---------- */
@@ -354,25 +355,25 @@ export const RESOURCES = [
   {
     kao: 'φ(．．)',
     name: 'ModGuard',
-    body: 'Blocks script mods from doing things you didn’t expect, like contacting outside servers.',
+    body: 'Blocks common virus attempts, finds the mod responsible, and alerts you and the ModGuard team.',
     href: 'https://www.patreon.com/TwistedMexi/posts/modguard-mod-v1-98126153',
   },
   {
     kao: '(⌐■_■)',
     name: 'Scarlet’s Realm',
-    body: 'Lists of broken and updated mods, plus malware alerts.',
+    body: 'Daily tracker of working and broken mods, plus a form to report issues.',
     href: 'https://scarletsrealm.com/',
   },
   {
     kao: '(っ´▽`)っ',
-    name: 'Luthienrising’s posts',
-    body: 'Patch-day tracking of which mods broke and which are fixed.',
-    href: 'https://www.patreon.com/cw/luthienrising',
+    name: 'Luthienrising',
+    body: 'Lists the mods and CC that broke or got updated after each patch, organized by creator.',
+    href: 'https://forums.ea.com/users/luthienrising/63956?messages.widget.messagelistfornodebyrecentactivitywidget-tab-main-user-message-lists-0=newest',
   },
   {
     kao: '(๑•̀ㅂ•́)و✧',
     name: 'Sims Discord servers',
-    body: 'Helpers can read your exact error and walk you through it.',
+    body: 'Read mod updates and malware warnings from creators, and get help for your specific errors.',
     href: null,
   },
 ]
@@ -382,5 +383,5 @@ export const FOR_CREATORS = [
   'Add preview images and clearly explain what is in each download.',
   'Warn players about known conflicts or issues.',
   'Turn on two-factor authentication for Patreon, CurseForge, and your email.',
-  'Post a short note when you push an update so that players know that it’s you.',
+  'Post a short changelog with each update so players know what changed.',
 ]

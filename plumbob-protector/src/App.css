@@ -1163,12 +1163,6 @@ h2.heading {
   text-underline-offset: 3px;
 }
 
-.no-link {
-  font-size: 14px;
-  font-weight: 700;
-  color: #4e635a;
-}
-
 .creators {
   display: flex;
   flex-wrap: wrap;
