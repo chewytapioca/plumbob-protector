@@ -954,22 +954,22 @@ h2.heading {
   display: block;
 }
 
+.fix-hint {
+  font-size: 15px;
+  color: #4e635a;
+  margin-top: -8px;
+}
+
 .fix-steps {
   padding: 0;
   list-style: none;
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
-  gap: 14px;
+  grid-template-columns: repeat(auto-fill, minmax(min(280px, 100%), 1fr));
+  gap: 16px;
 }
 
-.step {
-  background: #fffdf7;
-  border: 2px dashed #9db892;
-  border-radius: 8px;
-  padding: 18px;
-  display: flex;
-  flex-direction: column;
-  gap: 12px;
+.step-li {
+  display: grid;
   animation: stepIn 0.3s ease both;
 }
 
@@ -978,9 +978,92 @@ h2.heading {
   to { opacity: 1; transform: none; }
 }
 
+.stepcard {
+  display: grid;
+  perspective: 1400px;
+}
+
+.stepcard .face {
+  background: #fffdf7;
+  border: 2px dashed #9db892;
+  border-radius: 8px;
+  padding: 18px;
+  gap: 12px;
+}
+
+.stepcard .face.back {
+  background: #eef4e8;
+  gap: 10px;
+}
+
+.stepcard .btn {
+  align-self: flex-start;
+}
+
+.stepcard-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.stepcard-title {
+  font-size: 20px;
+  line-height: 1.25;
+  color: #2e6b4f;
+}
+
+.stepcard-front {
+  flex: 1;
+  font-size: 15px;
+  line-height: 1.5;
+}
+
+.stepcard-backtitle {
+  flex: 1;
+  font-weight: 700;
+  font-size: 15px;
+  line-height: 1.25;
+  color: #2e6b4f;
+}
+
+.stepcard-back {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  font-size: 14px;
+  line-height: 1.45;
+}
+
+.sb {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.sq {
+  margin: 0;
+  padding-left: 10px;
+  border-left: 3px solid #9db892;
+  font-style: italic;
+  color: #3c5a4c;
+}
+
+.src {
+  font-size: 12px;
+  line-height: 1.4;
+  color: #5b7266;
+}
+
+.src a {
+  color: #2e6b4f;
+}
+
 .num-square {
   width: 36px;
   height: 36px;
+  flex-shrink: 0;
   border-radius: 6px;
   background: #b9d3ae;
   color: #2f4a3e;
@@ -992,10 +1075,45 @@ h2.heading {
   justify-content: center;
 }
 
-.step-text {
-  flex: 1;
+.num-square.small {
+  width: 28px;
+  height: 28px;
+  font-size: 15px;
+}
+
+.fix-callout {
+  background: #fffdf7;
+  border: 2px solid #7fa373;
+  border-radius: 8px;
+  padding: 18px 20px;
+  font-size: 15px;
+  line-height: 1.5;
+}
+
+.fix-callout-title {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 18px;
+  color: #2e6b4f;
+}
+
+.donts {
+  padding-left: 22px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
   font-size: 16px;
   line-height: 1.5;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
 }
 
 .stuck {

@@ -12,6 +12,7 @@ import {
   CHECKLIST,
   SOURCES,
   PATHS,
+  DONTS,
   RESOURCES,
   FOR_CREATORS,
 } from './data.jsx'
@@ -569,6 +570,66 @@ function Before({ go }) {
 
 /* ---------- troubleshooting ---------- */
 
+function SourceNote({ b }) {
+  return (
+    <>
+      {b.q && <blockquote className="sq">“{b.q}”</blockquote>}
+      {b.src && (
+        <p className="src">
+          {b.url ? (
+            <a href={b.url} target="_blank" rel="noopener noreferrer">
+              {b.src}
+              <span className="sr-only"> (opens in a new tab)</span>
+            </a>
+          ) : (
+            b.src
+          )}
+        </p>
+      )}
+    </>
+  )
+}
+
+function StepCard({ n, st }) {
+  const [on, setOn] = useState(false)
+  return (
+    <div className={'stepcard' + (on ? ' on' : '')}>
+      <div className="flipper">
+        <div className="face front" aria-hidden={on}>
+          <div className="stepcard-top">
+            <span className="num-square mono">{n}</span>
+            <CsfTag csf={st.csf} small />
+          </div>
+          <h3 className="mono stepcard-title">{st.title}</h3>
+          <p className="stepcard-front">{st.front}</p>
+          <button type="button" className="btn btn-secondary btn-sm" aria-expanded={on} tabIndex={on ? -1 : 0} onClick={() => setOn(true)}>
+            <span aria-hidden="true">↻</span>
+            <span>Details and sources</span>
+          </button>
+        </div>
+        <div className="face back" aria-hidden={!on}>
+          <div className="stepcard-top">
+            <span className="num-square mono small">{n}</span>
+            <span className="mono stepcard-backtitle">{st.title}</span>
+          </div>
+          <div className="stepcard-back">
+            {st.back.map((b, i) => (
+              <div className="sb" key={i}>
+                {b.p && <p>{b.p}</p>}
+                <SourceNote b={b} />
+              </div>
+            ))}
+          </div>
+          <button type="button" className="btn btn-secondary btn-sm back-btn" tabIndex={on ? 0 : -1} onClick={() => setOn(false)}>
+            <span aria-hidden="true">↺</span>
+            <span>Back</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  )
+}
+
 function Fix({ go }) {
   const [path, setPath] = useState('bad')
   const current = PATHS[path]
@@ -597,15 +658,36 @@ function Fix({ go }) {
           <span>{current.short}: do these in order</span>
           <Plumbob size={22} />
         </h2>
+        <p className="fix-hint">Flip a card to see the details and sources.</p>
         <ol className="fix-steps" key={path}>
           {current.steps.map((st, i) => (
-            <li className="step" key={st.text} style={{ animationDelay: (i * 0.08).toFixed(2) + 's' }}>
-              <span className="num-square mono">{i + 1}</span>
-              <span className="step-text">{st.text}</span>
-              <CsfTag csf={st.csf} small />
+            <li className="step-li" key={st.title} style={{ animationDelay: (i * 0.08).toFixed(2) + 's' }}>
+              <StepCard n={i + 1} st={st} />
             </li>
           ))}
         </ol>
+        {current.callout && (
+          <aside className="fix-callout stack-8" aria-label={current.callout.title}>
+            <h3 className="mono fix-callout-title">
+              <Kao size={16}>(°ロ°) !</Kao>
+              <span>{current.callout.title}</span>
+            </h3>
+            <SourceNote b={current.callout} />
+            <p>{current.callout.p}</p>
+          </aside>
+        )}
+      </section>
+
+      <section className="stack-16" aria-labelledby="donts">
+        <H2 id="donts" size={24}>
+          <span>What not to do</span>
+          <Kao size={18}>(｀・ω・´)</Kao>
+        </H2>
+        <ul className="donts">
+          {DONTS.map((d) => (
+            <li key={d}>{d}</li>
+          ))}
+        </ul>
       </section>
 
       <div className="stuck">
