@@ -56,83 +56,84 @@ export const FILE_TYPES = [
     kao: '(◕‿◕)',
     tone: 'safe',
     verdict: 'Normal',
-    front: 'Hair, clothes, furniture, and most mods. This is what CC should look like.',
     csf: 'identify',
+
+    front:
+      'Most CC: hair, clothing, makeup, skins, furniture, build/buy items, poses, etc. CAS items or Build/Buy items are always .package files. Can still break the game through a wrong version, a conflict, or a corrupted file.',
+
     backTitle: 'Under the hood',
+
     back: [
-      'A DBPF container: meshes, textures, images, and tuning XML. The game parses it as data, so it is not an ordinary code-execution path.',
-      'The risk here is integrity and provenance, not format. A tampered or outdated package can override tuning and silently change behaviour without ever crashing.',
-      'So verify the uploader and the update date, and open the file in Sims 4 Studio if you want to see what it actually overrides.',
+      'This is what nearly all CC is: hair, clothing, makeup, skins, furniture, build/buy items, poses, etc.',
+      'Commenters treat it as the low-risk format.',
+      'A .package can still break the game through a wrong version, a conflict, or a corrupted file.',
+      'Plain .package files can go up to five folders deep, per the resource.cfg lines in the beginners’ guide post in our dataset.',
     ],
+
     quote:
       '"CC, such as CAS items or Build/Buy items, are always .PACKAGE files."',
+
     source: {
       text: 'r/sims4cc, does anyone have a list of the cc creators that were hacked??, 4/23/2025',
       url: 'https://www.reddit.com/r/sims4cc/comments/1k5mnmj/',
     },
   },
+
   {
     ext: '.ts4script',
     kao: '(・_・;)',
     tone: 'caution',
     verdict: 'Be careful',
-    front: 'A script mod. It runs code, so only install it from a creator you trust.',
     csf: 'protect',
-    backTitle: 'Why this one is a trust decision',
+
+    front:
+      'Runs real code with the game; legitimate for gameplay mods, such as MCCC, UI Cheats, and functional objects. A gameplay mod with a script is expected, while hair, clothes, furniture, or poses with a script means stop and check.',
+
+    backTitle: 'Under the hood',
+
     back: [
-      'A .ts4script is a ZIP of Python that the game imports at launch. That is arbitrary code execution inside the game process, at your user account’s privileges, with the same filesystem and network reach as anything else you run.',
-      'So every script mod is a supply-chain decision about three parties: the creator, the host, and whichever account actually uploaded the file.',
-      'Loader quirk worth knowing: scripts only load from Mods or one folder down. Nest one deeper and it silently never runs, which also hides it from your own review.',
-      'ModGuard is egress control for script mods, not antivirus. It blocks ts4scripts that try to open internet connections and names the culprit. It did not detect the April 2025 wave.',
+      'These contain actual Python code that runs with the game.',
+      'They are legitimate for anything that changes gameplay, such as MCCC, UI Cheats, Wicked Whims, and functional objects.',
+      'Script mods must sit in Mods or one folder deep, no further, or the game will not read them.',
+      'People often think a mod is broken when it is really buried too deep.',
+      'After every Sims update OR every mod update, make sure to re-check script files (these break the most often!).',
     ],
+
     quote:
-      '"if cc clothing comes with a script file that can also be a red flag since those only come as .packages."',
+      '"if cc clothing comes with a script file that can also be a red flag since those only come as .packages and dont need script files as theyre just clothes."',
+
     source: {
       text: 'r/thesims, Mods Are Not .exe/.bat Files. Ever., 6/29/2026',
       url: 'https://www.reddit.com/r/thesims/comments/1uigs1e/',
     },
   },
+
   {
-    ext: '.zip / .rar',
-    kao: '(・_・;)',
-    tone: 'caution',
-    verdict: 'Be careful',
-    front: 'An archive. Unzip it first, then check what is inside before it goes in Mods.',
-    csf: 'detect',
-    backTitle: 'Treat the archive listing as a manifest',
-    back: [
-      'A container carries no risk by itself. What matters is the inventory inside it, so read the listing before you extract.',
-      'You want .package files, plus .ts4script only for a gameplay mod. An "installer", a setup program, or a loose script beside plain CC is the mismatch to catch.',
-      'Watch for double extensions and long runs of spaces in a filename, both of which hide the real ending.',
-      'Windows hides known extensions by default, so turn them on in File Explorer or this whole check is invisible to you.',
-    ],
-    quote:
-      '"I always look in Zip folders before I unzip just to make sure that there aren’t any extra files."',
-    source: {
-      text: 'r/sims4cc, Better BuildBuy Data Folder, 8/31/2026',
-      url: 'https://www.reddit.com/r/sims4cc/comments/1w3gdiu/',
-    },
-  },
-  {
-    ext: '.exe  .bat',
+    ext: '.exe / .bat',
     kao: '(╥﹏╥)',
     tone: 'danger',
-    verdict: 'Red flag',
-    front: 'Programs. CC should never come as these. Do not open them.',
+    verdict: 'NEVER open these',
     csf: 'respond',
-    backTitle: 'What the 2024 payload actually did',
+
+    front:
+      'A mod has no reason to ship a program. This malware can steal browser logins, cookies, and saved cards. Do not open it "just to see."',
+
+    backTitle: 'Under the hood',
+
     back: [
-      'The February 2024 wave dropped a Python infostealer called Akira: a pynth directory in %temp% and a running python process.',
-      'Persistence was a registry Run key, reg add HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\Run /v updater /d Update.exe, so it came back on every boot.',
-      'It drove a Chromium instance to lift saved logins, cookies, autofill, and cards from every modern browser, took Steam and Telegram session data, scraped the clipboard for wallet addresses, and screenshotted the desktop.',
-      'It also did host recon and evasion: IP and geolocation lookups, hosting-provider checks, anti-VM and anti-sniffing, and traffic encrypted with its own certificate. Exfil went to api.gofile.io and oshi.at, C2 was cladrepublic.com, and it wormed through Discord via an injected script.',
-      'Which is why rotating passwords is not the whole fix. Stolen session cookies replay straight past MFA, so sign out everywhere and re-enroll, from a machine you never ran the file on.',
+      'The PSA "Mods Are Not .exe/.bat Files. Ever." appears in our dataset twice, and its top comments are the highest voted things we collected at 330, 156, 74, 47, and 42.',
+      'During the SimFileShare account hacks, commenters warned specifically about install.exe and install.bat appearing inside CC zips.',
+      'The Akira infostealer stole browser logins, cookies, and saved cards, took Steam and Telegram account info, scanned the clipboard for crypto addresses, took screenshots, and added itself to Windows startup.',
+      'The advice there was to wipe and reinstall Windows. :(',
+      'Do not open it "just to see."',
     ],
+
     quote:
-      '"anything that ends with .exe it’s most definitely not safe."',
+      '"anything that ends with .exe it\'s most definitely not safe."',
+
     source: {
-      text: 'r/thesims, PLEASE DO NOT DOWNLOAD MODS OR CC FROM CURSEFORGE, TSR, OR MODTHESIMS, 2/8/2024',
-      url: 'https://www.reddit.com/r/thesims/comments/1am4gpv/',
+      text: 'r/sims4cc, does anyone have a list of the cc creators that were hacked??, 4/23/2025',
+      url: 'https://www.reddit.com/r/sims4cc/comments/1k5mnmj/',
     },
   },
 ]
@@ -335,55 +336,73 @@ export const PATHS = {
 export const THREATS = [
   {
     kao: '(ﾟﾛﾟ)',
-    title: 'The fake "verify you are human" page',
+    title: 'Fake verification pages',
     csf: 'detect',
+
     front:
-      'A full screen page says to press a few keys and paste something to prove you are human. Players in our data hit this one in November 2026.',
-    backTitle: 'Clipboard injection, or paste-and-run',
+      'Never paste a command a website tells you to run, whatever it claims to be verifying.',
+
+    backTitle: 'Under the hood',
+
     back: [
-      'The page silently writes a command into your clipboard, then social-engineers you into pasting it into the Run dialog or a terminal.',
-      'That moves execution out of the browser sandbox entirely, so there is no malicious download for the browser or an extension to block, and the victim performs the install themselves.',
-      'The tell is simple and worth teaching as an absolute: a real captcha never asks you to paste anything anywhere.',
+      'These steps have you paste in something to download to your PC, targeting passwords and logins.',
+      'Run an ad blocker and back out of AdFly, Linkvertise, and survey walls.',
+      'Our data has people stuck on download chains that are filled with ads and never take them to the actual download.',
+      'Never paste a command a website tells you to run, whatever it claims to be verifying.',
     ],
+
     source: {
       text: 'r/sims4cc, Info Sharing About Virus Attacks, 11/1/2026',
       url: 'https://www.reddit.com/r/sims4cc/comments/1xkwqjz/info_sharing_about_virus_attacks/',
     },
   },
+
   {
     kao: '(º﹃º)',
-    title: 'A trusted site serving a bad file',
+    title: 'Compromised creator accounts',
     csf: 'identify',
+
     front:
-      'CurseForge, TSR, ModTheSims, and SimFileShare have all hosted compromised uploads. The site was not the attacker.',
-    backTitle: 'Supply-chain compromise through maintainer accounts',
+      'When a hub or a creator account is compromised, pause downloads from it instead of judging file by file.',
+
+    backTitle: 'Under the hood',
+
     back: [
-      'Attackers stole creator credentials and pushed poisoned updates to items that already had years of downloads and good reviews, so reputation signals kept pointing the wrong way.',
-      'The signature is a quiet update: an existing, well-reviewed file revised with no patch notes and no mention anywhere the creator normally posts.',
-      'Detection lag is the reason the community says to pause an entire hub rather than judge file by file. During a wave you cannot tell a clean item from a poisoned one by looking.',
-      'Practical consequence: weight the upload and update dates over download counts and star ratings.',
+      'Go to the creator’s own page rather than a search result, a mirror, or a reupload.',
+      'Check the account name letter by letter. If the name is misspelled or the account is new for a long-standing modder, it may be an imposter.',
+      'Look at the update date and the patch notes before you grab an update.',
+      'Make sure that any update comes with patch notes, and check to see if the creator has mentioned the new upload on social media.',
+      'In our data, the uploads were usually hijacked accounts rather than the creator going bad.',
     ],
+
     source: {
       text: 'r/Sims4, Warning that ModTheSims has multiple compromised accounts, 3/1/2026',
       url: 'https://www.reddit.com/r/Sims4/comments/1ri85o4/warning_that_modthesims_has_multiple_compromised/',
     },
   },
+
   {
     kao: '(＠_＠)',
-    title: 'After an infostealer, a password change is not enough',
+    title: 'What malware can steal',
     csf: 'respond',
+
     front:
-      'People in our data changed their passwords and still lost Discord, Facebook, and EA accounts afterwards.',
-    backTitle: 'Session tokens outlive the password',
+      'Malware can steal browser logins, cookies, saved cards, and account information. Change your passwords from a device you trust.',
+
+    backTitle: 'Under the hood',
+
     back: [
-      'Modern stealers take session cookies as well as credentials. A replayed cookie authenticates an already-signed-in session, so it never meets your new password and never prompts for MFA.',
-      'The fix is to invalidate sessions: sign out of all devices, rotate the password, then re-enroll MFA, in that order and from a clean machine.',
-      'Then check what the attacker may have left behind: mail forwarding rules, recovery addresses, and connected or OAuth apps on your email, Discord, and EA accounts.',
-      'In our data the account most often lost first was the one used to sign in everywhere else, which makes email the first thing to secure.',
+      'The Akira infostealer stole browser logins, cookies, and saved cards.',
+      'It took Steam and Telegram account information, scanned the clipboard for crypto addresses, and took screenshots.',
+      'It added itself to Windows startup.',
+      'Delete the suspicious file and run a full scan.',
+      'Order matters. Changing a password while typing it on an infected machine can hand over the new one too.',
+      'The advice in the reverse engineering comment was to switch the computer off and reinstall Windows.',
     ],
+
     source: {
-      text: 'r/sims4cc, having to rebuild mod foldier after virus/malware, 7/1/2026',
-      url: 'https://www.reddit.com/r/sims4cc/comments/1ukopbt/having_to_rebuild_mod_foldier_after_virusmalware/',
+      text: 'r/thesims, PLEASE DO NOT DOWNLOAD MODS OR CC FROM CURSEFORGE, TSR, OR MODTHESIMS FOR THE TIME BEING, 2/8/2024',
+      url: 'https://www.reddit.com/r/thesims/comments/1am4gpv/',
     },
   },
 ]
