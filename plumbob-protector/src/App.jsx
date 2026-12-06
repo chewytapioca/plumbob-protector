@@ -476,10 +476,55 @@ function useSavedChecks() {
   return [checked, setChecked]
 }
 
+// Flowers and sparkles that burst out when the checklist hits 8/8.
+const BURST = Array.from({ length: 18 }, (_, i) => {
+  const angle = (i / 18) * Math.PI * 2 + (i % 2 ? 0.17 : 0)
+  const dist = 90 + (i % 3) * 45
+  return {
+    dx: Math.round(Math.cos(angle) * dist * 1.7),
+    dy: Math.round(Math.sin(angle) * dist * 0.9 - 30),
+    spin: ((i * 67) % 300) - 150,
+    size: 14 + (i % 3) * 6,
+    kind: i % 3 === 1 ? 'sparkle' : 'flower',
+    fill: ['#7FA373', '#E8C468', '#2E6B4F', '#B9D3AE'][i % 4],
+    delay: (i % 4) * 0.04,
+  }
+})
+
+function Burst() {
+  return (
+    <div className="burst" aria-hidden="true">
+      {BURST.map((b, i) => (
+        <span
+          key={i}
+          className="bit"
+          style={{ '--dx': b.dx + 'px', '--dy': b.dy + 'px', '--spin': b.spin + 'deg', animationDelay: b.delay + 's' }}
+        >
+          {b.kind === 'sparkle' ? <Sparkle size={b.size} fill="#E8C468" /> : <Plumbob size={b.size} fill={b.fill} />}
+        </span>
+      ))}
+    </div>
+  )
+}
+
 function Before({ go }) {
   const [checked, setChecked] = useSavedChecks()
   const done = checked.filter(Boolean).length
   const total = CHECKLIST.length
+  const allDone = done === total
+  const [party, setParty] = useState(0)
+
+  useEffect(() => {
+    if (!party) return
+    const t = setTimeout(() => setParty(0), 1600)
+    return () => clearTimeout(t)
+  }, [party])
+
+  const toggle = (i) => {
+    const next = checked.map((v, j) => (j === i ? !v : v))
+    if (next.every(Boolean) && !allDone) setParty(Date.now())
+    setChecked(next)
+  }
 
   return (
     <main className="main page">
@@ -500,7 +545,7 @@ function Before({ go }) {
         .
       </PageHead>
 
-      <section className="panel meadow wig-host stack-18" aria-labelledby="check">
+      <section className={'panel meadow wig-host stack-18' + (party ? ' panel-party' : '')} aria-labelledby="check">
         <Sprig size={40} style={{ position: 'absolute', right: 28, top: -18, transform: 'rotate(18deg)' }} />
         <div className="split center">
           <div className="stack-6">
@@ -512,20 +557,33 @@ function Before({ go }) {
               <span>
                 {done} of {total} complete
               </span>
-              {done === total ? <span>(ﾉ◕ヮ◕)ﾉ*:・ﾟ✧</span> : null}
+              {allDone ? <span className="count-kao">(ﾉ◕ヮ◕)ﾉ*:・ﾟ✧</span> : null}
             </p>
           </div>
           <button type="button" className="btn btn-secondary reset-btn" onClick={() => setChecked(CHECKLIST.map(() => false))}>
             Reset
           </button>
         </div>
-        <div className="progress" role="progressbar" aria-label="Checklist progress" aria-valuemin={0} aria-valuemax={total} aria-valuenow={done}>
-          <div style={{ width: Math.round((done / total) * 100) + '%' }} />
+        <div className="progress-wrap">
+          <div
+            className={'progress' + (allDone ? ' full' : '')}
+            role="progressbar"
+            aria-label="Checklist progress"
+            aria-valuemin={0}
+            aria-valuemax={total}
+            aria-valuenow={done}
+          >
+            <div style={{ width: Math.round((done / total) * 100) + '%' }} />
+          </div>
+          {party ? <Burst key={party} /> : null}
+        </div>
+        <div role="status">
+          {allDone ? <p className="done-msg">All set! You’re ready to download safely. Happy simming! ♪</p> : null}
         </div>
         <div className="stack-10">
           {CHECKLIST.map((t, i) => (
             <label key={t.text} className={'row' + (checked[i] ? ' row-done' : '')}>
-              <input type="checkbox" checked={checked[i]} onChange={() => setChecked((p) => p.map((v, j) => (j === i ? !v : v)))} />
+              <input type="checkbox" checked={checked[i]} onChange={() => toggle(i)} />
               <span className="row-text">{t.text}</span>
               <CsfTag csf={t.csf} small />
             </label>
