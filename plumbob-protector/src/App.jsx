@@ -747,7 +747,7 @@ function Fix({ go }) {
       <section className="stack-16" aria-labelledby="donts">
         <H2 id="donts" size={24}>
           <span>What not to do</span>
-          <Kao size={18}>(｀・ω・´)</Kao>
+          <Kao size={18}>(•﹏•;)</Kao>
         </H2>
         <ul className="donts">
           {DONTS.map((d) => (
@@ -803,10 +803,9 @@ function Resources() {
       <section className="panel meadow wig-host creators" aria-labelledby="creators">
         <Sprig size={40} style={{ position: 'absolute', left: 22, top: -18, transform: 'rotate(-20deg)' }} />
         <div className="creators-intro stack-10">
-          <CsfTag csf="Protect" />
           <H2 id="creators">
             <span>For creators</span>
-            <Kao>✎ᐝ.</Kao>
+            <Kao>(˘▽˘)✎</Kao>
           </H2>
           <p>Small habits to help players trust your downloads and keep your accounts safe.</p>
         </div>
