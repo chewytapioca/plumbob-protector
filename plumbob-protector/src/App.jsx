@@ -484,7 +484,9 @@ function Before({ go }) {
   return (
     <main className="main page">
       <PageHead step={2} title="Before you download" kao="(・ω・)ノ">
-        Run through this checklist before every download. Not sure which file types are normal? See the{' '}
+        Run through this checklist before you download Mods or CC.
+        <br />
+        Not sure which file types are normal? Check the{' '}
         <a
           className="text-link"
           href="#basics"
@@ -535,15 +537,15 @@ function Before({ go }) {
         <div className="stack-6">
           <H2 id="sources">
             <span>Where Simmers download</span>
-            <Kao>(￣ω￣;)</Kao>
+            <Kao className="kao-sys">( ˘͈ ᵕ ˘͈ )</Kao>
           </H2>
         </div>
         <div className="table-wrap">
           <table>
             <thead>
               <tr>
-                <th scope="col">Source type</th>
-                <th scope="col">What Simmers said</th>
+                <th scope="col">Source</th>
+                <th scope="col">Community experience</th>
                 <th scope="col">Tip</th>
               </tr>
             </thead>

@@ -142,22 +142,22 @@ export const FILE_TYPES = [
 /* ---------- before you download ---------- */
 
 export const CHECKLIST = [
-  { text: 'Keep a list of your script mods and who made them.', csf: 'Identify' },
+  { text: 'Keep a list of your Mods and their creators.', csf: 'Identify' },
   { text: 'Sort Mods by creator or type, and keep a separate test folder for new downloads.', csf: 'Identify' },
-  { text: 'Back up your saves and Mods folder before every game update.', csf: 'Protect' },
+  { text: 'Back up your saves and Mods folder before every game update.', csf: 'Identify' },
   { text: 'Download from the creator’s official page, not reuploads or link shorteners.', csf: 'Protect' },
-  { text: 'Use an ad-blocker so fake Download buttons can’t trick you.', csf: 'Protect' },
-  { text: 'Install ModGuard to stop script mods from doing unexpected things.', csf: 'Protect' },
-  { text: 'Scan downloads with your antivirus before opening them.', csf: 'Detect' },
-  { text: 'Check the files: only .package and .ts4script are normal.', csf: 'Detect' },
+  { text: 'Use an ad-blocker to avoid fake Download buttons.', csf: 'Protect' },
+  { text: 'Install ModGuard to catch and block suspicious script mod behavior.', csf: 'Protect' },
+  { text: 'Scan downloads with your antivirus before opening them.', csf: 'Protect' },
+  { text: 'Check the file types; only .package and .ts4script are normal.', csf: 'Detect' },
 ]
 
 export const SOURCES = [
-  { name: 'Creator’s own page (Tumblr, Patreon)', said: 'Trusted when the creator has a long history', tip: 'Get it from the original page, not a reupload' },
-  { name: 'CurseForge', said: 'Uploads are reviewed before posting', tip: 'Still check the file types' },
-  { name: 'The Sims Resource', said: 'Well known, lots of ads', tip: 'Use an ad-blocker and ignore fake buttons' },
-  { name: 'Mod The Sims', said: 'Great archive, less moderation now', tip: 'Check the upload date and comments' },
-  { name: 'Reuploads and link shorteners', said: '"Don’t use sketchy websites like SimsDom or Linkvertise"', tip: 'Skip these entirely' },
+  { name: 'Creator’s own page (Tumblr, Patreon)', said: 'Trusted when the creator has a credible history', tip: 'Download from the original page and avoid reuploads' },
+  { name: 'CurseForge', said: 'Uploads are reviewed before being posted', tip: 'Verify the file types' },
+  { name: 'The Sims Resource', said: 'Well-known, but lots of ads', tip: 'Use an ad-blocker and ignore fake Download buttons' },
+  { name: 'Mod The Sims', said: 'Great archive, but less moderation now', tip: 'Check the file’s upload date and comments' },
+  { name: 'Reuploads and link shorteners', said: 'Avoid sketchy websites reported by the community', tip: 'Skip these entirely' },
 ]
 
 /* ---------- troubleshooting ---------- */

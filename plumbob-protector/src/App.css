@@ -21,6 +21,11 @@
   white-space: nowrap;
 }
 
+/* Anonymous Pro draws empty boxes for some kaomoji characters; use system fonts instead. */
+.kao-sys {
+  font-family: system-ui, 'Segoe UI Symbol', sans-serif;
+}
+
 .kao-strong {
   color: #2e6b4f;
 }
