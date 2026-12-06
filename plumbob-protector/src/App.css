@@ -170,6 +170,28 @@
   gap: 8px;
 }
 
+.foot-name,
+.foot-note,
+.foot-gh {
+  font-weight: 700;
+  font-size: 16px;
+  color: #2e6b4f;
+}
+
+.foot-gh {
+  text-decoration: none;
+}
+
+.foot-gh .kao-sys,
+.foot-note {
+  font-weight: 400;
+}
+
+.foot-gh-text {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
 /* ---------- layout ---------- */
 
 .main {

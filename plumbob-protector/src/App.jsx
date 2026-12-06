@@ -178,9 +178,20 @@ function Foot() {
       <div className="foot-inner">
         <span className="foot-bit">
           <Plumbob size={20} />
-          <span>Plumbob Protector · Stephanie Lee &amp; Christina Nguyen · INFO 410, Autumn 2026</span>
+          <span className="mono foot-name">plumbob protector</span>
+          <Kao size={12}>˖⁺‧₊˚</Kao>
         </span>
-        <span>Student project, not affiliated with EA or Maxis.</span>
+        <a
+          className="mono foot-gh"
+          href="https://github.com/chewytapioca/plumbob-protector"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <span className="kao-sys" aria-hidden="true">₍^. .^₎⟆</span>{' '}
+          <span className="foot-gh-text">peek at our code ↗</span>
+          <span className="sr-only"> (opens in a new tab)</span>
+        </a>
+        <span className="foot-note">Student project; not affiliated with EA or Maxis.</span>
       </div>
     </footer>
   )
